@@ -14,6 +14,9 @@ export async function getStaticPaths() {
 
 const { post, slug } = Astro.props;
 const { Content, headings } = await render(post);
+const publicGuide = ['ai-companion-robot-price', 'ai-companion-robot-wifi'].includes(slug);
+const hero = publicGuide ? undefined : post.data.hero;
+const image = publicGuide ? '/images/brand/icon-512.png' : (hero?.src ?? SITE.ogImage);
 const sections = headings.filter((heading) => heading.depth === 2);
 const modified = post.data.updatedDate;
 const updatedDate = modified?.toLocaleDateString('en-US', {
@@ -29,7 +32,7 @@ const jsonLd = {
   description: post.data.description,
   datePublished: post.data.date.toISOString(),
   dateModified: (post.data.updatedDate ?? post.data.date).toISOString(),
-  image: new URL(post.data.hero?.src ?? SITE.ogImage, SITE.url).toString(),
+  image: new URL(image, SITE.url).toString(),
   author: { '@type': 'Organization', name: SITE.name },
   publisher: { '@type': 'Organization', name: SITE.name },
   wordCount: post.data.wordCount,
@@ -58,8 +61,9 @@ const relatedPosts = (await getCollection('blog'))
 <Base
   title={post.data.title}
   description={post.data.description}
-  image={post.data.hero?.src}
-  imageAlt={post.data.hero?.alt}
+  requireAge={!publicGuide}
+  image={image}
+  imageAlt={publicGuide ? 'AIB Robot logo' : hero?.alt}
   ogType="article"
   jsonLd={post.data.faq.length ? [jsonLd, faqJsonLd] : jsonLd}
 >
@@ -87,10 +91,10 @@ const relatedPosts = (await getCollection('blog'))
         {post.data.tags.map((t) => <a class="tag" href={`/blog/tag/${t}/`}>{t.replace(/-/g, ' ')}</a>)}
       </div>
     )}
-    {post.data.hero && (
+    {hero && (
       <figure class="article-hero">
-        <img src={post.data.hero.src} alt={post.data.hero.alt} decoding="async" fetchpriority="high" />
-        {post.data.hero.caption && <figcaption>{post.data.hero.caption}</figcaption>}
+        <img src={hero.src} alt={hero.alt} decoding="async" fetchpriority="high" />
+        {hero.caption && <figcaption>{hero.caption}</figcaption>}
       </figure>
     )}
     {sections.length > 3 && (

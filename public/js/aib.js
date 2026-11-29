@@ -3,7 +3,6 @@
   'use strict';
 
   var CART_KEY = 'aib-cart-v1';
-  var REQUEST_KEY = 'aib-requests';
   var AGE_COOKIE = 'aib_age';
   var AGE_DAYS = 365;
 
@@ -14,10 +13,6 @@
       currency: 'USD',
       maximumFractionDigits: 0,
     }).format(v);
-  }
-
-  function uid() {
-    return 'AIB-' + Date.now().toString(36).toUpperCase() + '-' + Math.random().toString(36).slice(2, 6).toUpperCase();
   }
 
   function setCookie(name, value, days) {
@@ -209,45 +204,15 @@
     });
     return data;
   }
-  function saveRequest(record) {
-    var all = [];
-    try { all = JSON.parse(localStorage.getItem(REQUEST_KEY) || '[]'); } catch (e) { all = []; }
-    all.unshift(record);
-    localStorage.setItem(REQUEST_KEY, JSON.stringify(all.slice(0, 30)));
-  }
-  function mailtoHref(record) {
-    var subject = encodeURIComponent(record.subject || ('AIB Robot — ' + (record.type || 'inquiry')));
-    var lines = [];
-    lines.push('Request ID: ' + record.id);
-    lines.push('Type: ' + record.type);
-    lines.push('Date: ' + record.createdAt);
-    lines.push('');
-    Object.keys(record.fields || {}).forEach(function (k) {
-      if (k === 'website' || k === 'company_url_honeypot') return;
-      lines.push(k + ': ' + record.fields[k]);
-    });
-    if (record.cart && record.cart.length) {
-      lines.push('');
-      lines.push('Cart:');
-      record.cart.forEach(function (it) {
-        lines.push(
-          '- ' + it.name +
-          (it.material ? ' / ' + it.material : '') +
-          (it.voiceBox ? ' + voice box' : '') +
-          ' × ' + it.qty +
-          ' @ ' + money(it.unitPrice) +
-          (it.voiceBox ? ' + ' + money(it.voicePrice) : '')
-        );
-      });
-      lines.push('Indicated total (to be confirmed): ' + money(record.total));
-    }
-    return 'mailto:?subject=' + subject + '&body=' + encodeURIComponent(lines.join('\n'));
-  }
   function bindForm(form) {
     if (!form || form.getAttribute('data-bound') === '1') return;
     form.setAttribute('data-bound', '1');
-    form.addEventListener('submit', function (e) {
+    var pending = false;
+    var lastPayload = '';
+    var requestId = '';
+    form.addEventListener('submit', async function (e) {
       e.preventDefault();
+      if (pending) return;
       var err = form.querySelector('[data-form-error]');
       if (err) { err.classList.remove('is-visible'); err.textContent = ''; }
       var pot = form.querySelector('[name="website"]');
@@ -264,21 +229,52 @@
         }
         return;
       }
-      var fields = serializeForm(form);
-      var type = form.getAttribute('data-aib-form') || 'inquiry';
+      var type = form.getAttribute('data-aib-form');
       var includeCart = form.getAttribute('data-include-cart') === 'true';
-      var cart = includeCart ? readCart() : [];
       var record = {
-        id: uid(),
         type: type,
-        subject: form.getAttribute('data-subject') || ('AIB Robot ' + type),
-        createdAt: new Date().toISOString(),
-        fields: fields,
-        cart: cart,
-        total: cartTotal(cart),
+        fields: serializeForm(form),
+        cart: includeCart ? readCart().map(function (item) {
+          return { slug: item.slug, qty: Number(item.qty), material: item.material, voiceBox: !!item.voiceBox };
+        }) : [],
       };
-      saveRequest(record);
-      if (includeCart) clearCart();
+      var bodyWithoutId = JSON.stringify(record);
+      if (bodyWithoutId !== lastPayload) {
+        lastPayload = bodyWithoutId;
+        requestId = 'AIB-' + crypto.randomUUID().replace(/-/g, '').toUpperCase();
+      }
+      record.id = requestId;
+
+      var submit = form.querySelector('[type="submit"]');
+      pending = true;
+      if (submit) submit.disabled = true;
+      form.setAttribute('aria-busy', 'true');
+      var receipt;
+      try {
+        var response = await fetch('/api/inquiries', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(record),
+          signal: AbortSignal.timeout(15000),
+        });
+        receipt = await response.json();
+        if (!response.ok || receipt.id !== requestId) throw new Error(receipt.error || 'The server did not confirm receipt. Please try again.');
+      } catch (error) {
+        if (err) {
+          err.textContent = error.message || 'We could not send your request. Please try again.';
+          err.classList.add('is-visible');
+        }
+        return;
+      } finally {
+        pending = false;
+        if (submit) submit.disabled = false;
+        form.removeAttribute('aria-busy');
+      }
+
+      if (includeCart) {
+        try { clearCart(); } catch { /* The server already received the request. */ }
+      }
+      if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { form_type: type });
 
       var success = form.parentElement.querySelector('[data-form-success]') || form.querySelector('[data-form-success]');
       form.classList.add('is-hidden');
@@ -286,10 +282,7 @@
         success.classList.add('is-visible');
         var idEl = success.querySelector('[data-request-id]');
         if (idEl) idEl.textContent = record.id;
-        var mail = success.querySelector('[data-mailto]');
-        if (mail) mail.setAttribute('href', mailtoHref(record));
-        var summary = success.querySelector('[data-request-summary]');
-        if (summary) summary.textContent = JSON.stringify(record, null, 2);
+        success.focus({ preventScroll: true });
         success.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
     });

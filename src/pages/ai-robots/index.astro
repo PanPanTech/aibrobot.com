@@ -1,7 +1,5 @@
 ---
 import Base from '../../layouts/Base.astro';
-import ProductCard from '../../components/ProductCard.astro';
-import Picture from '../../components/Picture.astro';
 import PriceDisclaimer from '../../components/PriceDisclaimer.astro';
 import { aiRobots } from '../../data/products';
 
@@ -10,18 +8,20 @@ const robots = aiRobots();
 <Base
   title="AI bionic robots"
   description="A 164 cm F-cup facial-expression head on a figure body, listed at $3,099 as of 15 November 2026. Available to order. It does not walk. Connectivity is confirmed before dispatch."
+  requireAge={false}
+  image="/images/brand/icon-512.png"
+  imageAlt="AIB Robot logo"
 >
   <div class="wrap">
     <header class="page-hero">
       <p class="kicker">AI bionic robots</p>
-      <h1>An expression head on a body. Not a walking robot.</h1>
+      <h1>AI expression-head robot.</h1>
       <p class="lead">
         The AI figure in this catalog is a 164 cm F-cup body with expression head #1068, listed at $3,099 as of 15 November 2026. It is available to order. Companion figures elsewhere on the site are a different, transitional product.
       </p>
     </header>
 
-    <div class="split top" style="margin-bottom:3.5rem">
-      <div class="prose">
+    <div class="prose" style="margin-bottom:3.5rem">
         <p>
           Notes supplied with this head describe a voice platform, a touch display of about four inches, a microphone and speakers, Wi-Fi and Bluetooth, and facial expressions that include a smile, a made face, and a kiss. The same notes mention language switching, stories, weather, reminders, and saved questions, and they give about eight hours of standby and about three hours of continuous interaction. We have not timed those figures ourselves, and we do not add claims we have not read — no walking gait, no constant body temperature, and no promise of a particular conversational model.
         </p>
@@ -34,23 +34,13 @@ const robots = aiRobots();
         <p>
           The optional <a href="/voice-box">AI voice box</a> is a different product. It is an audio add-on at $100, pending confirmation, and it does not depend on connecting an expression head to a home network.
         </p>
-      </div>
-      <div>
-        <div class="frame" style="aspect-ratio:1">
-          <Picture
-            src="/images/heroes/glasses"
-            alt="An adult figure with blonde hair and glasses in a pale jacket — collection photography, not a certified photograph of expression head #1068."
-            width={1000}
-            height={1000}
-          />
-        </div>
-        <p class="photo-caption">Collection photography. Not a certified studio photograph of head #1068. The listing we are using describes that figure as 164 cm, F-cup, with head #1068.</p>
-      </div>
+      <p>Read the <a href="/blog/ai-companion-robot-price/">price and ownership guide</a> and the <a href="/blog/ai-companion-robot-wifi/">Wi-Fi guide</a> before choosing a configuration.</p>
     </div>
 
     <PriceDisclaimer />
-    <div class="grid-3" style="margin-top:2rem;margin-bottom:4rem">
-      {robots.map((p) => <ProductCard product={p} />)}
-    </div>
+    <section class="prose" style="margin-top:2rem;margin-bottom:4rem">
+      <h2>Product listing for adults 18+</h2>
+      {robots.map((product) => <p><a href={`/ai-robots/${product.slug}/`}>View the {product.name} specifications and photos</a></p>)}
+    </section>
   </div>
 </Base>

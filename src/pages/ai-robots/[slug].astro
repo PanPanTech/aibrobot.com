@@ -23,7 +23,7 @@ const jsonLd = {
   audience: { '@type': 'PeopleAudience', suggestedMinAge: 18 },
   offers: {
     '@type': 'Offer',
-    url: new URL(`/ai-robots/${product.slug}`, SITE.url).toString(),
+    url: new URL(`/ai-robots/${product.slug}/`, SITE.url).toString(),
     priceCurrency: 'USD',
     price: price,
     availability: 'https://schema.org/PreOrder',

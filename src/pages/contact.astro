@@ -10,7 +10,7 @@ import FormSuccess from '../components/FormSuccess.astro';
     <header class="page-hero">
       <p class="kicker">Contact</p>
       <h1>Write to us.</h1>
-      <p class="lead">There is no published street address and no invented telephone number on this site. Use this form — or the <a href="/checkout">order-request</a> flow if you already have figures in your inquiry bag.</p>
+      <p class="lead">Use this form to contact AIB Robot. If you already have figures in your inquiry bag, send an <a href="/checkout/">order request</a>.</p>
     </header>
     <div class="split top" style="margin-bottom:4.5rem">
       <div class="prose">
@@ -22,8 +22,8 @@ import FormSuccess from '../components/FormSuccess.astro';
         </p>
       </div>
       <div>
-        <FormSuccess title="Your message has been recorded." />
-        <form data-aib-form="contact" data-subject="AIB Robot — contact" novalidate>
+        <FormSuccess title="Your message has been received." />
+        <form data-aib-form="contact" method="post" action="/api/inquiries" novalidate>
           <p class="form-error" data-form-error role="alert"></p>
           <div class="form-row">
             <div class="field">
@@ -55,7 +55,7 @@ import FormSuccess from '../components/FormSuccess.astro';
           </div>
           <div class="field">
             <label for="c-message">Message</label>
-            <textarea id="c-message" name="message" required></textarea>
+            <textarea id="c-message" name="message" maxlength="4000" required></textarea>
           </div>
           <div class="field sr-only" aria-hidden="true">
             <label for="c-website">Leave blank</label>
@@ -66,9 +66,9 @@ import FormSuccess from '../components/FormSuccess.astro';
             <span>I confirm that I am 18 or older.</span>
           </label>
           <button class="btn" type="submit">Send message</button>
-          <p class="fine">This form is stored in your browser and prepared as an email draft so we can receive it.</p>
+          <p class="fine">We use your details to respond to your message. See our <a href="/privacy/">privacy notice</a>.</p>
           <noscript>
-            <p>JavaScript is required to record this message. Please enable it.</p>
+            <p>Enable JavaScript to send your message.</p>
           </noscript>
         </form>
       </div>

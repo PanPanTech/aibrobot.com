@@ -1,0 +1,13 @@
+{
+  "name": "aibrobot",
+  "pages_build_output_dir": "dist",
+  "compatibility_date": "2026-11-29",
+  "d1_databases": [
+    {
+      "binding": "INQUIRIES",
+      "database_name": "aibrobot-inquiries",
+      "database_id": "82b492f5-fede-4888-8580-f0cbba4e9239",
+      "migrations_dir": "migrations"
+    }
+  ]
+}

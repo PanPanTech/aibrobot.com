@@ -2,7 +2,7 @@
 
 ## 站点定位
 - **AIB Robot（AI Bionic Robot）**：英文 DTC 品类站，卖 **AI 仿生 / 陪伴机器人**——1 款 AI 表情头仿生机器人（WM-164-F-1068，164 cm 身体，**不能行走**，$3,099）+ 约 19 款成人陪伴人偶（STPE / 硅胶 / TPE，站内称"过渡产品"）+ AI 语音盒（$100 加购）。
-- **成人站（18+）**：有年龄门（`AgeGate.astro` + cookie `aib_age`），`<meta name="rating" content="adult">`。
+- **成人站（18+）**：目录、成人商品页和其余成人内容保留年龄门与成人评级。AI 表情头分类说明和价格、Wi-Fi 两篇纯文字指南不走年龄门，使用品牌图标作为分享图。商品详情保留年龄门。
 - 目标：Google 自然搜索 + AI 搜索（ChatGPT / Perplexity / Google AI 模式）引用 → 询价单（/cart → /checkout 下单请求、/contact、/wholesale）。
 - 市场：英文，美国 / 欧盟（有美国仓、欧盟仓清单页 /in-stock-us、/in-stock-eu）。
 
@@ -19,7 +19,7 @@
 - 名称：AIB Robot / 法定名 AI Bionic Robot；英文；仅 18+
 - 价格（截至 2026-11-15）：STPE $2,199（原价 $2,599）；AI 表情头 $3,099；硅胶按 2025-10-04 建议零售；语音盒 $100（待确认）
 - 库存与最终价格付款前书面再确认；不公布库存数量
-- ⚠️ 站内**没有任何联系邮箱 / 电话 / WhatsApp**。TODO：用户提供对外询盘邮箱后补到 site.ts、Footer、JSON-LD、llms.txt
+- 站内对外联系入口为 `/contact/`。对外询盘邮箱待站点所有者确认。
 - 不确定的事实（认证、行走能力、AI 功能、价格）不要编造，留 TODO
 
 ## 关键词策略（依据 GSC 2026-08-31 ~ 11-28：总曝光 4、点击 0，仅 2 个词）
@@ -32,19 +32,19 @@
 - 博客在 `src/content/blog/*.md`（Astro content collection）；`npm run import-blog` 只从 `incoming-articles/` 拷贝，不生成内容
 - 每篇：开头 40–60 字直接回答 + 对比表 + FAQ；内链 → 对应 /products/ 或 /ai-robots/ → /cart、/contact
 - 标题 ≤ 60 字符，description ≤ 155 字符，含 2026
-- 新文章同步 llms.txt（TODO：目前 **llms.txt 不存在**，线上 404）；sitemap 由 @astrojs/sitemap 自动生成（`/left` 已排除）
-- 图片不得露骨；年龄门要保留
+- 新文章同步 `public/llms.txt`；sitemap 自动生成，收录 200 的正式域名地址，排除购物车、结账、离站和错误页。
+- 图片不得露骨；成人商品页和成人目录保留年龄门。
 
 ## 技术
 - Astro 5 静态站，`npm ci && npm run build` → `dist/`；Node 20+
-- 托管：Cloudflare Workers（静态资源 + `public/_worker.js`：裸域 301 → www；`_headers`、`_redirects`）。仓库里**没有 wrangler.toml / GitHub Actions**，有 `.wrangler/tmp` → 看起来是本地 `wrangler` 部署。TODO：确认部署命令、Cloudflare 项目名、是否有定时任务（本机 schtasks 未见相关任务）
+- 托管：Cloudflare Pages 项目 `aibrobot`、生产分支 `main`。项目通过 Wrangler 直接部署，没有连接 GitHub。`public/_worker.js` 处理裸域跳转和询盘，`wrangler.jsonc` 配置 D1 绑定。
 - canonical 域：https://www.aibrobot.com（`astro.config.mjs` site、robots.txt 已指向 www sitemap-index.xml）
 - GA4：**G-DJ4Q4NBE1K**（媒体资源 564767075「AIB Robot」，账号 414295528）
-  - ⚠️ 线上所有页面都有 GA4，但 **main 分支没有**——代码在未合并的 PR #4 `cursor/add-ga4-public-pages-52d4`（Base.astro head）。说明线上是从"main + PR#4"的本地工作区构建的。**从 main 直接构建部署会把 GA4 删掉**——部署前先合并 PR #4。
-- 询盘/下单表单（`public/js/aib.js` `bindForm`）：⚠️ **只写入浏览器 localStorage，不发到任何服务器**；成功页的 mailto 链接**没有收件人**（`mailto:?subject=`）。即询盘目前根本到不了商家。也**没有 `generate_lead` 事件**。TODO：接询盘后端（参考 panpantechnology 的 `/api/inquiries`）或至少 mailto 填真实邮箱，并在提交成功时 `gtag('event','generate_lead',{form_type})`
-- /cart、/checkout 当前 `index, follow`，建议 noindex
+  - PR #4 已合并到 `main`。表单只在服务器确认收件之后触发 `generate_lead`，参数只有 `form_type`。
+- 联系、批发和下单表单通过 `/api/inquiries` 写入 `aibrobot-inquiries`。登录 Cloudflare 控制台后可到 Workers & Pages → D1 → aibrobot-inquiries 查看。`inquiries` 表将 request ID、类型、时间与表单内容分开记录。生产邮件通知等收件邮箱确认后配置。
+- `/cart/`、`/checkout/` 使用 noindex，已从 sitemap 排除。
 
 ## 工作流
-- 新改动开分支 `seo/<主题>-<MMDD>` / `post/<slug>-<MMDD>`，`npm run build` 通过后合并 main，**从 main 构建部署**
+- 新改动开分支 `seo/<主题>-<MMDD>` / `post/<slug>-<MMDD>`，构建通过后合并 main。生产从干净的 `main` 执行 `npm ci`、`npm run build` 和 `npx wrangler pages deploy --project-name aibrobot --branch main --commit-hash <main SHA>`。如有新 D1 迁移，先执行 `npx wrangler d1 migrations apply aibrobot-inquiries --remote`。
 - 每周看 GSC：先盯收录（2026-11-29：已编入 32，未编入 75 = 重定向 31、已发现未编入 33、已抓取未编入 9、备用规范 2）
 - 跨站规范见 `E:\桌面\SEO`（总控）

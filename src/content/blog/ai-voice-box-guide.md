@@ -84,7 +84,7 @@ Start from the figure you want, then add the module as a named option. On the pr
 
 A clear request might say that you are interested in the 165 cm silicone companion, want the optional $100 voice box, and need confirmation of its fitting, power arrangement and controls. Add that you would like the current operating notes and a breakdown of any fitting cost. That message gives the seller specific points to answer.
 
-Keep the response with your order record. The site's inquiry bag creates a request and stores its contents in your browser. It establishes no payment or stock hold. Follow the current instructions for actually sending the request, and retain the correspondence that confirms what was offered. Our [privacy page](/privacy) explains the local storage behavior.
+Keep the response with your order record. The inquiry bag keeps your selections in your browser until you send the order request. Successful submission gives you a request ID. It does not pay for a figure or put a unit on hold. Save the correspondence confirming what was offered. Our [privacy page](/privacy/) explains how the form handles your information.
 
 ## Prepare for cleaning and storage
 

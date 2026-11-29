@@ -74,7 +74,7 @@ Keep the quotation, accepted order, invoice and carrier reference together. If a
 
 ## Understand the current request and payment process
 
-Checkout currently creates an order request. The website takes no card payment on these pages. Requests may be stored in the browser and offered as an email draft, so check that your message has actually been sent through the agreed channel. A locally saved request by itself does not establish that the seller received it.
+Checkout sends an order request and shows a request ID when the server receives it. Keep that ID for any follow-up. The website takes no card payment at checkout.
 
 The [terms](/terms) require confirmation of the specific unit, final price and shipping arrangement. Payment is arranged only through the accepted process once an appropriate processor is approved. Do not email a card number. Retain the written acceptance and a receipt showing what was paid and to whom.
 

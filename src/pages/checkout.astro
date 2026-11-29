@@ -6,6 +6,7 @@ import { PRICE_DISCLAIMER } from '../data/site';
 <Base
   title="Order request"
   description="Submit an order request to AIB Robot. Inventory and the final price are confirmed before payment. No card is charged on this page."
+  noindex
 >
   <div class="wrap">
     <header class="page-hero">
@@ -21,11 +22,12 @@ import { PRICE_DISCLAIMER } from '../data/site';
         <p class="fine" style="margin-top:1.25rem">{PRICE_DISCLAIMER}</p>
       </div>
       <div>
-        <FormSuccess title="Your order request has been recorded." />
+        <FormSuccess title="Your order request has been received." />
         <form
           data-aib-form="checkout"
+          method="post"
+          action="/api/inquiries"
           data-include-cart="true"
-          data-subject="AIB Robot — order request"
           novalidate
         >
           <p class="form-error" data-form-error role="alert"></p>
@@ -69,7 +71,7 @@ import { PRICE_DISCLAIMER } from '../data/site';
           </div>
           <div class="field">
             <label for="o-notes">Notes — head, skin, options, questions</label>
-            <textarea id="o-notes" name="notes" placeholder="For example: a preferred head, STPE rather than TPE, the voice box, or a question about stairs and weight."></textarea>
+            <textarea id="o-notes" name="notes" maxlength="4000" placeholder="For example: a preferred head, STPE rather than TPE, the voice box, or a question about stairs and weight."></textarea>
           </div>
           <div class="field sr-only" aria-hidden="true">
             <label for="o-website">Leave blank</label>
@@ -85,10 +87,10 @@ import { PRICE_DISCLAIMER } from '../data/site';
           </label>
           <button class="btn" type="submit">Submit order request</button>
           <p class="fine">
-            A copy is stored in this browser and prepared as an email draft so we can receive it. Please also send the draft — a request that stays only on your device cannot be fulfilled.
+            We use your details to confirm whether we can fulfill the request and to prepare a quote. See our <a href="/privacy/">privacy notice</a>.
           </p>
           <noscript>
-            <p>JavaScript is required to submit this request. Please enable it, or write to us with your name, email, address, and the figures you want.</p>
+            <p>Enable JavaScript to send your order request with the figures in your inquiry bag.</p>
           </noscript>
         </form>
       </div>

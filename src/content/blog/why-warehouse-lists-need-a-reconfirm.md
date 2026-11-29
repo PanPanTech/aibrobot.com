@@ -54,7 +54,7 @@ A current photograph, where available, can help connect appearance to the reply.
 
 ## Keep availability separate from a reservation
 
-AIB Robot's inquiry bag stores a request in your browser. Adding a figure records your preference, but it does not reserve a warehouse unit. The site confirms a specific configuration and price before written acceptance of an order.
+AIB Robot's inquiry bag keeps your selections in your browser until you submit an order request. Adding a figure records your preference without reserving a warehouse unit. The site confirms a specific configuration and price before written acceptance of an order.
 
 That distinction matters while questions are still being answered. A unit discussed earlier may need another availability check if the conversation resumes later or the requested configuration changes. Ask what the current reply covers when you are ready to proceed.
 

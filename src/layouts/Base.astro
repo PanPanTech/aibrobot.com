@@ -28,8 +28,8 @@ interface Props {
 const {
   title,
   description = SITE.description,
-  image = SITE.ogImage,
-  imageAlt = 'AIB Robot — an adult figure in a pale jacket, beside the AIB Robot name.',
+  image,
+  imageAlt,
   canonical,
   noindex = false,
   requireAge = true,
@@ -39,10 +39,10 @@ const {
 
 const fullTitle = title.includes(SITE.name) ? title : `${title} — ${SITE.name}`;
 const pathname = Astro.url.pathname.replace(/\/$/, '');
-const canonicalPath = pathname === '/blog' || pathname.startsWith('/blog/') ? `${pathname}/` : pathname;
-const computedCanon = canonicalPath ? new URL(canonicalPath, SITE.url).toString() : SITE.url;
+const computedCanon = new URL(pathname === '/404' ? pathname : `${pathname}/`, SITE.url).toString();
 const canon = canonical ?? computedCanon;
-const ogImg = image.startsWith('http') ? image : new URL(image, SITE.url).toString();
+const ogImg = new URL(image ?? (requireAge ? SITE.ogImage : '/images/brand/icon-512.png'), SITE.url).toString();
+const ogAlt = imageAlt ?? (requireAge ? 'AIB Robot — an adult figure in a pale jacket, beside the AIB Robot name.' : 'AIB Robot logo');
 ---
 <!doctype html>
 <html lang="en" data-require-age={requireAge ? 'true' : 'false'}>
@@ -58,7 +58,7 @@ const ogImg = image.startsWith('http') ? image : new URL(image, SITE.url).toStri
     </script>
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
-    <meta name="rating" content="adult" />
+    {requireAge && <meta name="rating" content="adult" />}
     <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow'} />
     <link rel="canonical" href={canon} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -73,13 +73,13 @@ const ogImg = image.startsWith('http') ? image : new URL(image, SITE.url).toStri
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canon} />
     <meta property="og:image" content={ogImg} />
-    <meta property="og:image:alt" content={imageAlt} />
+    <meta property="og:image:alt" content={ogAlt} />
     <meta property="og:locale" content={SITE.locale} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImg} />
-    <meta name="twitter:image:alt" content={imageAlt} />
+    <meta name="twitter:image:alt" content={ogAlt} />
     <link rel="alternate" type="application/rss+xml" title="AIB Robot Journal" href="/rss.xml" />
     <style is:inline>
       .age-gate{display:none;position:fixed;inset:0;z-index:200;background:#f3eee6;align-items:center;justify-content:center}

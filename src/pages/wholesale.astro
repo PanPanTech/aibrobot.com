@@ -22,8 +22,8 @@ import FormSuccess from '../components/FormSuccess.astro';
         </p>
       </div>
       <div>
-        <FormSuccess title="Your wholesale inquiry has been recorded." />
-        <form data-aib-form="wholesale" data-subject="AIB Robot — wholesale inquiry" novalidate>
+        <FormSuccess title="Your wholesale inquiry has been received." />
+        <form data-aib-form="wholesale" method="post" action="/api/inquiries" novalidate>
           <p class="form-error" data-form-error role="alert"></p>
           <div class="form-row">
             <div class="field">
@@ -55,7 +55,7 @@ import FormSuccess from '../components/FormSuccess.astro';
           </div>
           <div class="field">
             <label for="wh-interest">Lines of interest</label>
-            <textarea id="wh-interest" name="interest" required placeholder="Expression head, silicone companions, STPE companions, US or EU warehouse bodies, voice box, and any configurations you already have in mind."></textarea>
+            <textarea id="wh-interest" name="interest" maxlength="4000" required placeholder="Expression head, silicone companions, STPE companions, US or EU warehouse bodies, voice box, and any configurations you already have in mind."></textarea>
           </div>
           <div class="field sr-only" aria-hidden="true">
             <label for="wh-website">Leave blank</label>
@@ -70,9 +70,9 @@ import FormSuccess from '../components/FormSuccess.astro';
             <span>I understand that AIB Robot will not misdeclare shipments and will not supply prohibited or child-like figures.</span>
           </label>
           <button class="btn" type="submit">Send wholesale inquiry</button>
-          <p class="fine">This form is stored in your browser and prepared as an email draft so we can receive it. It is not a payment and not a contract.</p>
+          <p class="fine">We use your details to respond to your inquiry. See our <a href="/privacy/">privacy notice</a>.</p>
           <noscript>
-            <p>JavaScript is required to record this inquiry. Please enable it, or write to us describing your business and your interest.</p>
+            <p>Enable JavaScript to send your inquiry.</p>
           </noscript>
         </form>
       </div>

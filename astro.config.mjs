@@ -12,6 +12,7 @@ for (const filename of readdirSync(blogDirectory).filter((name) => name.endsWith
   if (modified) blogDates.set(`/blog/${slug}`, new Date(modified).toISOString());
 }
 const latestBlogDate = [...blogDates.values()].sort().at(-1);
+const excludedPaths = new Set(['/404', '/left', '/cart', '/checkout']);
 
 export default defineConfig({
   site: 'https://www.aibrobot.com',
@@ -24,14 +25,14 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
-      filter: (page) => !page.includes('/left'),
+      filter: (page) => !excludedPaths.has(new URL(page).pathname.replace(/\/$/, '')),
       changefreq: 'weekly',
       lastmod: new Date('2026-11-16'),
       serialize(item) {
         const pathname = new URL(item.url).pathname.replace(/\/$/, '');
+        item.url = new URL(`${pathname}/`, item.url).toString();
         const articleDate = blogDates.get(pathname);
         if (pathname === '/blog' || pathname.startsWith('/blog/')) {
-          item.url = new URL(`${pathname}/`, item.url).toString();
           item.lastmod = articleDate ?? latestBlogDate;
         }
         return item;
