@@ -204,6 +204,42 @@
     });
     return data;
   }
+  var UTM_KEY = 'aib-utm-v1';
+  var UTM_FIELDS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+  // Keeps the landing page's UTM tags for this tab, so a visitor who lands on a guide and then opens /contact still carries them.
+  function rememberUtm() {
+    try {
+      var params = new URLSearchParams(window.location.search);
+      var found = {};
+      UTM_FIELDS.forEach(function (k) { if (params.get(k)) found[k] = params.get(k).slice(0, 300); });
+      if (Object.keys(found).length) sessionStorage.setItem(UTM_KEY, JSON.stringify(found));
+    } catch (e) { /* storage blocked */ }
+  }
+  function pageMeta() {
+    var meta = {
+      page_url: window.location.href.slice(0, 1000),
+      page_title: document.title.slice(0, 300),
+      language: (document.documentElement.lang || navigator.language || 'en').slice(0, 300),
+    };
+    try {
+      var utm = JSON.parse(sessionStorage.getItem(UTM_KEY) || '{}');
+      UTM_FIELDS.forEach(function (k) { if (typeof utm[k] === 'string' && utm[k]) meta[k] = utm[k]; });
+    } catch (e) { /* storage blocked */ }
+    return meta;
+  }
+  function bindContactClicks() {
+    document.addEventListener('click', function (e) {
+      var link = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!link || typeof window.gtag !== 'function') return;
+      var href = link.getAttribute('href') || '';
+      var method = '';
+      if (/^mailto:/i.test(href)) method = 'email';
+      else if (/^tel:/i.test(href)) method = 'phone';
+      else if (/^https?:\/\/(wa\.me|api\.whatsapp\.com|(www\.)?whatsapp\.com)\//i.test(href)) method = 'whatsapp';
+      if (method) window.gtag('event', 'contact_click', { method: method });
+    });
+  }
+
   function bindForm(form) {
     if (!form || form.getAttribute('data-bound') === '1') return;
     form.setAttribute('data-bound', '1');
@@ -244,6 +280,7 @@
         requestId = 'AIB-' + crypto.randomUUID().replace(/-/g, '').toUpperCase();
       }
       record.id = requestId;
+      record.meta = pageMeta();
 
       var submit = form.querySelector('[type="submit"]');
       pending = true;
@@ -453,6 +490,8 @@
     }
 
     renderCount();
+    rememberUtm();
+    bindContactClicks();
     initProductGalleries();
     initFilters('[data-product-grid]', '[data-filter-bar]');
     document.querySelectorAll('form[data-aib-form]').forEach(bindForm);

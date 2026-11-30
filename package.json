@@ -8,7 +8,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "import-blog": "node scripts/import-blog.mjs"
+    "import-blog": "node scripts/import-blog.mjs",
+    "test:inquiry": "node scripts/test-inquiry-forward.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.12",
