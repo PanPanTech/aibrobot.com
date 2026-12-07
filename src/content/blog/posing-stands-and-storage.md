@@ -38,7 +38,7 @@ The current AIB Robot collection includes bodies at 45 and 51 kg. Even a lighter
 | Long pause in use | Material instructions and electronics storage guidance | Review condition regularly and follow battery instructions |
 | Moving between rooms | Clear route, assistance, and handling method | Prepare the destination before beginning the move |
 
-Use the [height and weight guide](/blog/how-to-choose-height-cup-and-weight) to identify the actual dimensions of your figure. The support method should suit the complete configuration, including any electronic head.
+Use the [height and weight guide](/blog/how-to-choose-height-cup-and-weight/) to identify the actual dimensions of your figure. The support method should suit the complete configuration, including any electronic head.
 
 ## Prepare the position before moving the figure
 
@@ -56,7 +56,7 @@ Begin from a stable supported position. Move one joint at a time and watch the s
 
 Stop at unexpected resistance, looseness, or an unusual sound. Record the joint and symptom before trying again. If a movement is unclear, ask for the instructions or a demonstration for that exact body.
 
-Take particular care with fingers during dressing, and with the neck while adjusting the head. Avoid pulling from the end of a limb when the movement is intended at another joint. The [skeleton and options article](/blog/size-weight-and-internal-skeleton-options) explains what to confirm about hands, feet, and frame versions.
+Take particular care with fingers during dressing, and with the neck while adjusting the head. Avoid pulling from the end of a limb when the movement is intended at another joint. The [skeleton and options article](/blog/size-weight-and-internal-skeleton-options/) explains what to confirm about hands, feet, and frame versions.
 
 Once the pose is set, inspect contact points and any tightly folded areas. A supported position should allow you to check the surface without repeatedly lifting the whole figure.
 
@@ -78,7 +78,7 @@ Light, color-fast fabric is a sensible starting point for contact with the figur
 
 Tight straps, jewelry, shoes, and waistbands can mark a soft surface when left in place. Loosen or remove items for longer storage where the guidance recommends it. Keep damp garments away from the figure and dry removable clothing fully before refitting.
 
-The [hair, makeup, and clothing guide](/blog/wigs-makeup-and-surface-aftercare) gives a more detailed method for introducing new styling materials.
+The [hair, makeup, and clothing guide](/blog/wigs-makeup-and-surface-aftercare/) gives a more detailed method for introducing new styling materials.
 
 ## Put the figure away clean and dry
 
@@ -92,11 +92,11 @@ Follow the supplied guidance on a supported resting position. Keep the head and 
 
 ## Store electronic components using their instructions
 
-For the [expression-head figure](/ai-robots/wm-164-f-1068), use the supplied power-down, charging, and storage directions for the exact version. Ask about the recommended state of charge and inspection routine before a long period out of use.
+For the [expression-head figure](/ai-robots/wm-164-f-1068/), use the supplied power-down, charging, and storage directions for the exact version. Ask about the recommended state of charge and inspection routine before a long period out of use.
 
 Keep components and connectors dry. Route cables so they cannot be pulled when the figure or support moves. Use the charger supplied or approved for the unit.
 
-The optional [voice box](/voice-box) has its own access and care requirements. Record those with the body instructions so cleaning and storage remain compatible with the fitted module.
+The optional [voice box](/voice-box/) has its own access and care requirements. Record those with the body instructions so cleaning and storage remain compatible with the fitted module.
 
 If liquid reaches an electronic area or a connector appears damaged, stop using it and request guidance. A surface cleaning mistake should be assessed before charging or testing the device.
 
@@ -108,4 +108,4 @@ Keep a clean nearby surface available for the approved care routine and arrange 
 
 For a longer pause, remove any damp or tight clothing, complete the material-specific care routine, check the joints and contact areas, and fit a suitable clean cover. Keep electronic instructions accessible with the charger.
 
-When you next uncover the figure, inspect the skin, support, hair, and connectors before moving it. Use the [first-week inspection sequence](/blog/first-week-unboxing-and-setup) as a reference. If you find damage or an unexpected change, photograph it and contact support through the [returns process](/returns) before attempting a repair.
+When you next uncover the figure, inspect the skin, support, hair, and connectors before moving it. Use the [first-week inspection sequence](/blog/first-week-unboxing-and-setup/) as a reference. If you find damage or an unexpected change, photograph it and contact support through the [returns process](/returns/) before attempting a repair.

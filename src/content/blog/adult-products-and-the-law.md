@@ -31,7 +31,7 @@ The useful outcome of a legal check is a decision about a particular transaction
 
 Prepare a short description before asking about admissibility. Include the adult appearance, material, body dimensions and intended private use. For an electronic configuration, identify the expression head, voice module, supplied power equipment and any wireless functions. Send a representative dressed photograph or specification page where the authority requests one. An accurate description lets an adviser distinguish the physical goods from unrelated software or ordinary display equipment.
 
-The current [AI expression-head figure](/ai-robots/wm-164-f-1068) has a manually posed body. It has limited powered head and facial functions. Overseas home-network operation remains unverified and needs confirmation for the supplied version. Describe those actual characteristics when seeking guidance. An advertised category name such as AI robot does little to establish the treatment of its materials, electronics or adult use.
+The current [AI expression-head figure](/ai-robots/wm-164-f-1068/) has a manually posed body. It has limited powered head and facial functions. Overseas home-network operation remains unverified and needs confirmation for the supplied version. Describe those actual characteristics when seeking guidance. An advertised category name such as AI robot does little to establish the treatment of its materials, electronics or adult use.
 
 Save the answer with the configuration it concerns. If you later change the head, body, destination or optional module, ask whether that change affects the assessment. Advice concerning a non-electronic body may leave questions about the new charger or radio-equipped head unanswered.
 
@@ -59,7 +59,7 @@ Confirming age at the website entrance and again during an inquiry supports the 
 
 AIB Robot declines inquiries for child-like figures, child styling and excluded cartoon lines. This applies to body selection, photographs, clothing requests and electronic configurations. Adding an expression mechanism leaves those scope rules in place. Buyers should review the confirmed unit as a whole, including the head and styling, rather than relying only on a body measurement.
 
-For a private purchase, provide only the identity or age information reasonably needed for the accepted process. Ask how any requested document will be received and handled before sending it. Public review posts and social-media messages are poor places for identity documents, delivery addresses or order paperwork. The website's [privacy page](/privacy) explains the information its current inquiry process handles.
+For a private purchase, provide only the identity or age information reasonably needed for the accepted process. Ask how any requested document will be received and handled before sending it. Public review posts and social-media messages are poor places for identity documents, delivery addresses or order paperwork. The website's [privacy page](/privacy/) explains the information its current inquiry process handles.
 
 ## Customs paperwork must match the transaction
 
@@ -77,7 +77,7 @@ A warehouse location tells you where a unit may dispatch. It does not establish 
 
 Your Europe explains that EU consumer rules can also cover a non-EU online trader specifically targeting EU consumers, with possible difficulties enforcing rights against a trader outside the EU. An EU warehouse label alone cannot answer the coverage question. [Your Europe guidance on shopping rights](https://europa.eu/youreurope/citizens/consumers/shopping/shopping-consumer-rights/index_en.htm)
 
-Read the [terms](/terms), [shipping information](/shipping) and [returns policy](/returns) before accepting a quote. Ask about any unclear phrase while there is still time to choose another configuration or decline the transaction. Mandatory protections, where applicable, remain relevant even if a sales document uses broad language about final sales.
+Read the [terms](/terms/), [shipping information](/shipping/) and [returns policy](/returns/) before accepting a quote. Ask about any unclear phrase while there is still time to choose another configuration or decline the transaction. Mandatory protections, where applicable, remain relevant even if a sales document uses broad language about final sales.
 
 ## Separate withdrawal from defects
 
@@ -99,4 +99,4 @@ Use the same method when a sales conversation offers an alternative head because
 
 A useful message states the destination, exact product and unresolved issue. For example, ask whether a described adult-realistic silicone figure with a separately specified electronic head can be imported for private use, and which documents are required. Include the relevant facts the authority requests and keep sensitive material in an appropriate private channel.
 
-For contractual questions, ask the seller to identify the rule or condition it intends to apply and how that affects the order. If an official answer and the proposed sales arrangement appear inconsistent, obtain qualified local advice before proceeding. The [EU buying guide](/blog/buying-a-companion-figure-in-the-eu) covers the additional cost and dispatch checks for that market. The [buyer checklist](/blog/buyers-checklist-before-you-order) helps turn those answers into a final configuration review.
+For contractual questions, ask the seller to identify the rule or condition it intends to apply and how that affects the order. If an official answer and the proposed sales arrangement appear inconsistent, obtain qualified local advice before proceeding. The [EU buying guide](/blog/buying-a-companion-figure-in-the-eu/) covers the additional cost and dispatch checks for that market. The [buyer checklist](/blog/buyers-checklist-before-you-order/) helps turn those answers into a final configuration review.

@@ -3,14 +3,14 @@ import type { Product } from '../data/products';
 import { formatPrice, startingPrice, heightBand, availabilityLabel, compareAtPrice, isWarehouseStock, lineLabel } from '../data/products';
 import Picture from './Picture.astro';
 
-interface Props { product: Product; }
-const { product: p } = Astro.props;
-const href = p.collection === 'ai-robot' ? `/ai-robots/${p.slug}` : `/products/${p.slug}`;
+interface Props { product: Product; showMedia?: boolean; }
+const { product: p, showMedia = true } = Astro.props;
+const href = p.collection === 'ai-robot' ? `/ai-robots/${p.slug}/` : `/products/${p.slug}/`;
 const price = startingPrice(p);
 const compare = compareAtPrice(p);
 const multi = Object.keys(p.prices).length > 1;
 const materials = p.materials.join(',');
-const hero = p.images[0];
+const hero = showMedia ? p.images[0] : undefined;
 ---
 <article
   data-product={p.slug}

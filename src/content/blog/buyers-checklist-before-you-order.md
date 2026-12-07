@@ -40,13 +40,13 @@ A single page of notes is enough if each entry is specific. Copy the product ide
 | Cost | Dated public figure price and requested options | Final breakdown, freight and agreed additional charges |
 | Arrival support | Current returns and shipping policies | Inspection process and contact route for the accepted order |
 
-Photographs help you choose a look. The information in this table establishes what you are actually requesting. Read our [guide to product listings](/blog/what-a-listing-should-show) if the relationship between a photograph, a specification and a quotation is unclear.
+Photographs help you choose a look. The information in this table establishes what you are actually requesting. Read our [guide to product listings](/blog/what-a-listing-should-show/) if the relationship between a photograph, a specification and a quotation is unclear.
 
 ## Check adult product scope and destination
 
 This site is for adults aged 18 and older. The current catalog contains adult companion figures from 157 cm upward and one adult expression-head figure. Child-like and anime figures fall outside the site's product scope. Check the actual listing rather than assuming that an image elsewhere in the category describes an item available here.
 
-The destination also matters. The product must be lawful where the package will be received, and AIB Robot declines prohibited destinations. The [compliance page](/compliance) and [shipping policy](/shipping) set out the site's position. A plain outer carton still requires accurate shipping and customs information.
+The destination also matters. The product must be lawful where the package will be received, and AIB Robot declines prohibited destinations. The [compliance page](/compliance/) and [shipping policy](/shipping/) set out the site's position. A plain outer carton still requires accurate shipping and customs information.
 
 If you are uncertain about import requirements, establish the destination's current official requirements before committing. State the receiving country when making an inquiry. A warehouse being located in your wider region does not answer every question about destination eligibility, customs formalities or delivery to your address.
 
@@ -64,7 +64,7 @@ Find the listed net weight before planning where the figure will live. The 165 c
 
 Walk the route from the receiving point to the intended room. Consider stairs, narrow turns, the place where you will open the carton and a supported surface for inspection. Ask about packed dimensions and packed weight if you need those to plan access. Product net weight and the weight of a complete shipment answer different questions.
 
-Decide whether you can carry and position the figure safely with the help available to you. Consider where it will be stored and supported between uses. If the handling plan is uncertain, ask about a more suitable configuration before requesting payment details. Read the [care information](/care) before buying a stand or copying a pose from a photograph.
+Decide whether you can carry and position the figure safely with the help available to you. Consider where it will be stored and supported between uses. If the handling plan is uncertain, ask about a more suitable configuration before requesting payment details. Read the [care information](/care/) before buying a stand or copying a pose from a photograph.
 
 ## Read the price date and option lines
 
@@ -80,7 +80,7 @@ A warehouse label on this site means the body appeared on a US or EU list receiv
 
 For an available-to-order product, ask about the current arrangement for the requested configuration. Lead time is confirmed in writing. The site publishes no delivery-day range borrowed from a general estimate, and the expression-head figure does not appear on those warehouse lists.
 
-If timing matters, give the actual deadline and ask what can be established. Distinguish preparation, dispatch and transit in the response. A statement that production can begin does not establish a delivery date. The [warehouse and made-to-order guide](/blog/in-stock-vs-made-to-order) explains how to choose between those paths.
+If timing matters, give the actual deadline and ask what can be established. Distinguish preparation, dispatch and transit in the response. A statement that production can begin does not establish a delivery date. The [warehouse and made-to-order guide](/blog/in-stock-vs-made-to-order/) explains how to choose between those paths.
 
 ## Check what the photographs establish
 
@@ -88,7 +88,7 @@ Read the gallery captions and the specification table together. Some photographs
 
 Ask which parts of the image are included. A wig, clothing, decorative accessory or support used for photography can alter the impression of the figure without establishing an order inclusion. If a detail is essential, identify it in your request rather than relying on the seller to infer it.
 
-The [photograph guide](/blog/reading-photographs-and-overlays) provides a method for checking overlays, lighting and sample heads. Save a copy of the particular image you are asking about alongside the reply, so that the question remains understandable later.
+The [photograph guide](/blog/reading-photographs-and-overlays/) provides a method for checking overlays, lighting and sample heads. Save a copy of the particular image you are asking about alongside the reply, so that the question remains understandable later.
 
 ## Confirm electronics through specific questions
 
@@ -96,7 +96,7 @@ For a voice-box request, ask about the exact module, fitting, controls, power ar
 
 For the expression head, identify the languages and interaction features you need. Ask about the supplied setup instructions and what current connectivity guidance applies to your destination. The listing does not promise conversation or facial-expression operation on US or EU home Wi-Fi. The body is manually posed and cannot walk.
 
-Also ask how to keep electronic openings dry during cleaning and what information support needs if the module arrives faulty. Save the answers with the order. Our [AI expression-head guide](/blog/ai-bionic-and-expression-robots) gives the wider feature and configuration context.
+Also ask how to keep electronic openings dry during cleaning and what information support needs if the module arrives faulty. Save the answers with the order. Our [AI expression-head guide](/blog/ai-bionic-and-expression-robots/) gives the wider feature and configuration context.
 
 ## Settle shipping and arrival arrangements
 
@@ -112,7 +112,7 @@ The returns policy distinguishes a sound figure supplied as described from trans
 
 For a defect, contact AIB Robot promptly with photographs of the carton, inner packing and issue. The remedy follows inspection and the actual problem. Possible outcomes include repair, replacement, a partial refund or another appropriate agreement. The accepted order establishes a clear inspection window.
 
-Electronic components are included in that process. An unknown home-network behavior and a component that fails the configuration confirmed in writing require different evidence. Retain the relevant setup correspondence. Agree the return method, address and freight responsibility before sending anything back. Read the complete [returns policy](/returns) before purchase.
+Electronic components are included in that process. An unknown home-network behavior and a component that fails the configuration confirmed in writing require different evidence. Retain the relevant setup correspondence. Agree the return method, address and freight responsibility before sending anything back. Read the complete [returns policy](/returns/) before purchase.
 
 ## Send a request someone can answer
 
@@ -120,4 +120,4 @@ A practical message identifies the selected product, material, requested head or
 
 For example, you might request the 175 cm silicone companion, ask whether a US-listed unit remains available, and request its actual head, material and freight quote. If you want the voice box, name the $100 option and ask about fitting. This keeps appearance, stock and electronics in the same written inquiry.
 
-Save the reply and check every requested change before accepting. The FTC advises keeping order details and seller correspondence when shopping online. AIB Robot's [terms](/terms) explain when an order becomes accepted and how payment arrangements are confirmed. [FTC online shopping guidance](https://consumer.ftc.gov/articles/online-shopping)
+Save the reply and check every requested change before accepting. The FTC advises keeping order details and seller correspondence when shopping online. AIB Robot's [terms](/terms/) explain when an order becomes accepted and how payment arrangements are confirmed. [FTC online shopping guidance](https://consumer.ftc.gov/articles/online-shopping)

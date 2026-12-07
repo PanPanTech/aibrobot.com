@@ -25,7 +25,7 @@ faq:
 
 Choose a warehouse-listed companion when you are willing to consider an existing unit's actual head, material and finish. Choose an available-to-order figure when the requested configuration needs its own current confirmation. Both paths require written confirmation of availability, price and shipping before payment.
 
-AIB Robot uses US and EU warehouse lists received in November 2026. They identify bodies to ask about, without supplying a live unit count or a delivery-day guarantee. This guide helps you choose a purchase path. The companion article on [warehouse reconfirmation](/blog/why-warehouse-lists-need-a-reconfirm) explains how a dated stock record becomes a current answer for a particular order.
+AIB Robot uses US and EU warehouse lists received in November 2026. They identify bodies to ask about, without supplying a live unit count or a delivery-day guarantee. This guide helps you choose a purchase path. The companion article on [warehouse reconfirmation](/blog/why-warehouse-lists-need-a-reconfirm/) explains how a dated stock record becomes a current answer for a particular order.
 
 ## Compare the decisions each path involves
 
@@ -44,11 +44,11 @@ Neither path automatically resolves the body weight, the included accessories or
 
 ## Use the regional pages to narrow the search
 
-The [US warehouse page](/in-stock-us) and [EU warehouse page](/in-stock-eu) filter the collection by the lists received. A smaller selection appears on the EU list, and some body availability overlaps between regions. That overlap does not establish that the same head and finish are available in both places.
+The [US warehouse page](/in-stock-us/) and [EU warehouse page](/in-stock-eu/) filter the collection by the lists received. A smaller selection appears on the EU list, and some body availability overlaps between regions. That overlap does not establish that the same head and finish are available in both places.
 
 If a body appears in both regions, give your receiving country and ask which actual unit can be supplied. Confirm its configuration before choosing between origins. A preferred region can help narrow the inquiry while freight and the actual delivery arrangement remain open.
 
-A body outside the regional pages may still appear in the full [shop](/shop) as available to order. That wording leaves room for a configuration and lead-time discussion. It establishes no completion date or confirmed production slot by itself.
+A body outside the regional pages may still appear in the full [shop](/shop/) as available to order. That wording leaves room for a configuration and lead-time discussion. It establishes no completion date or confirmed production slot by itself.
 
 ## Consider how much flexibility you have
 
@@ -62,9 +62,9 @@ For an available-to-order request, identify each option precisely. Head, skin to
 
 The 164 cm F-cup expression-head figure with head #1068 is available to order. It is listed at $3,099 as of 15 November 2026 and does not appear on the warehouse lists used by this site.
 
-A 164 cm F-cup STPE companion appears on the US and EU lists at the companion price of $2,199 as of the same date. That body listing does not include the separately configured expression head. If the moving face is the reason for your inquiry, begin from the [expression-head product page](/ai-robots/wm-164-f-1068).
+A 164 cm F-cup STPE companion appears on the US and EU lists at the companion price of $2,199 as of the same date. That body listing does not include the separately configured expression head. If the moving face is the reason for your inquiry, begin from the [expression-head product page](/ai-robots/wm-164-f-1068/).
 
-The expression-head order also needs confirmation of material and current connectivity guidance. The body is manually posed and cannot walk. A different supply path cannot change those product limits. Read the [AI category guide](/blog/ai-bionic-and-expression-robots) before deciding that waiting for an expression head matches your intended use.
+The expression-head order also needs confirmation of material and current connectivity guidance. The body is manually posed and cannot walk. A different supply path cannot change those product limits. Read the [AI category guide](/blog/ai-bionic-and-expression-robots/) before deciding that waiting for an expression head matches your intended use.
 
 ## Ask about three different parts of timing
 
@@ -80,7 +80,7 @@ A public figure price excludes a freight quotation. The shipping cost is confirm
 
 Ask about packed dimensions and packed weight if they affect cost or access. Carrier pricing may account for package size as well as actual weight. FedEx explains dimensional weight as a chargeable measure related to the space a package occupies. The eventual carrier and rate still depend on the order. [FedEx dimensional-weight guidance](https://www.fedex.com/en-us/shipping/packaging/what-is-dimensional-weight.html)
 
-Duties, taxes and clearance formalities, where applicable, follow the agreement described in the [shipping policy](/shipping). Plain outer packaging is requested and its method confirmed with the order. Customs information must remain accurate. Settle the destination arrangement before accepting either supply path.
+Duties, taxes and clearance formalities, where applicable, follow the agreement described in the [shipping policy](/shipping/). Plain outer packaging is requested and its method confirmed with the order. Customs information must remain accurate. Settle the destination arrangement before accepting either supply path.
 
 ## Work through a practical example
 
@@ -94,6 +94,6 @@ If the available configuration does not fit your requirements, ask about an avai
 
 Before accepting, check that the response names the body, material, head, finish, accepted options, origin and final cost. Ask for the current timing that applies to that configuration. Save any relevant photograph with the reply if it identifies the offered unit.
 
-AIB Robot's inquiry bag records preferences without reserving stock or charging a card. The [terms](/terms) explain written acceptance. If an existing unit becomes unavailable during the inquiry, review any proposed alternative before the order proceeds.
+AIB Robot's inquiry bag records preferences without reserving stock or charging a card. The [terms](/terms/) explain written acceptance. If an existing unit becomes unavailable during the inquiry, review any proposed alternative before the order proceeds.
 
 Choose the path that fits the configuration you want and the timing you can realistically accept. A useful warehouse answer describes an existing unit you would be comfortable receiving. A useful available-to-order answer describes a configuration and current lead time specific enough to plan around.

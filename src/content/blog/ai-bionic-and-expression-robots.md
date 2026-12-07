@@ -25,7 +25,7 @@ faq:
 
 An AI expression-head companion combines a realistic adult body with a head described as providing voice interaction and facial movement. The current AIB Robot listing is a 164 cm F-cup figure with head #1068, priced at $3,099 as of 15 November 2026. Its body is posed by hand. It cannot walk, and operation of its conversation and expression features on US or EU home Wi-Fi requires confirmation before dispatch.
 
-Start with those practical limits when comparing AI bionic robots. A category name can cover very different hardware, from an audio module inside a figure to a moving head or an independently mobile machine. This guide explains the expression-head figure in our catalog. Use the [price and ownership guide](/blog/ai-companion-robot-price) to compare written quotes and the [Wi-Fi guide](/blog/ai-companion-robot-wifi) to check connected features for your destination.
+Start with those practical limits when comparing AI bionic robots. A category name can cover very different hardware, from an audio module inside a figure to a moving head or an independently mobile machine. This guide explains the expression-head figure in our catalog. Use the [price and ownership guide](/blog/ai-companion-robot-price/) to compare written quotes and the [Wi-Fi guide](/blog/ai-companion-robot-wifi/) to check connected features for your destination.
 
 ## Compare the purchases available here
 
@@ -38,7 +38,7 @@ Your first decision concerns the interaction you want. A lifelike appearance, sp
 | Optional voice box | Audio add-on for a compatible configuration | $100, pending confirmation | Fitting, power, operating notes and current availability |
 | Expression-head figure | Limited head and neck movement with described voice and display features | $3,099 as of 15 November 2026 | Material, measurements, network guidance and final configuration |
 
-The companion figures are transitional products within AIB Robot's wider focus on AI bionic robots. They remain useful choices for buyers who primarily want a physical figure. An electronic option should earn its place in your order by providing a documented function you actually expect to use. Our [voice-box guide](/blog/ai-voice-box-guide) covers the smaller audio purchase in detail.
+The companion figures are transitional products within AIB Robot's wider focus on AI bionic robots. They remain useful choices for buyers who primarily want a physical figure. An electronic option should earn its place in your order by providing a documented function you actually expect to use. Our [voice-box guide](/blog/ai-voice-box-guide/) covers the smaller audio purchase in detail.
 
 ## Read the expression-head feature notes carefully
 
@@ -78,7 +78,7 @@ Some body photographs also carry a printed overlay that differs from the listing
 
 ## Establish the complete cost before payment
 
-The $3,099 figure is a dated listed price. It is reconfirmed before payment along with the selected material and configuration. Shipping is a separate quote based on the actual unit, its origin, destination and weight. Duties and clearance costs, where applicable, follow the written arrangement described in our [shipping policy](/shipping).
+The $3,099 figure is a dated listed price. It is reconfirmed before payment along with the selected material and configuration. Shipping is a separate quote based on the actual unit, its origin, destination and weight. Duties and clearance costs, where applicable, follow the written arrangement described in our [shipping policy](/shipping/).
 
 Ask whether any electronic service requires a subscription, an account or later charges. The listing contains no confirmed subscription schedule for this head. The appropriate response to that gap is a current written answer before you depend on a service. Adding recurring costs to a budget from another manufacturer's product would be equally unreliable.
 
@@ -86,24 +86,24 @@ A useful budget has separate entries for the figure, any optional audio module, 
 
 ## Use a practical confirmation workflow
 
-Begin with the [expression-head product page](/ai-robots/wm-164-f-1068) and save its current description. Write the product identifier, the dated price and the two limits that matter most to this purchase, manual body positioning and unresolved home-network operation. Add your requested material and destination.
+Begin with the [expression-head product page](/ai-robots/wm-164-f-1068/) and save its current description. Write the product identifier, the dated price and the two limits that matter most to this purchase, manual body positioning and unresolved home-network operation. Add your requested material and destination.
 
 Next, send the questions that determine whether the product will suit you. Prioritize the language and interaction features you need, the material, unit weight, setup requirements and support for an arrival defect. Ask how the electronics should be cleaned and which components must remain dry. Request the supplied operating notes before attempting unfamiliar maintenance.
 
 When an answer changes the configuration, keep that change in the same order record. For example, confirming an STPE body should lead to matching care instructions and a matching price confirmation. A general reply that the model is available leaves the material question open.
 
-Finally, compare the written offer against your original requirements. AIB Robot's inquiry bag records a request. It creates no charge or reservation. Our [buyer's checklist](/blog/buyers-checklist-before-you-order) helps bring the product, shipping and support answers into one record before an accepted order.
+Finally, compare the written offer against your original requirements. AIB Robot's inquiry bag records a request. It creates no charge or reservation. Our [buyer's checklist](/blog/buyers-checklist-before-you-order/) helps bring the product, shipping and support answers into one record before an accepted order.
 
 ## Plan for arrival and ongoing care
 
 Prepare a supported location for inspection before delivery. Photograph the outer carton, inner packing and any visible damage promptly. Check the supplied contents against the written configuration before beginning use. If an electronic component arrives dead or fails to meet what was confirmed, contact us with the record and photographs.
 
-The [returns policy](/returns) describes how transit damage, factory defects and an electronic component that is dead on arrival are handled. The appropriate remedy depends on the actual issue. Return shipping requires prior agreement on the method, address and responsibility for costs. This guide adds no separate warranty duration.
+The [returns policy](/returns/) describes how transit damage, factory defects and an electronic component that is dead on arrival are handled. The appropriate remedy depends on the actual issue. Return shipping requires prior agreement on the method, address and responsibility for costs. This guide adds no separate warranty duration.
 
 Follow the supplied care instructions for the confirmed body material and electronic head. Keep cleaning liquid, powder and oils away from ports, speakers and electronic openings. Ask before disassembly or replacement work, and identify the component involved when reporting a problem. A precise report helps establish whether the issue concerns power, setup, physical damage or a confirmed function.
 
 ## Choose against the experience you need
 
-A buyer interested in limited facial movement can use the expression-head listing as a starting point for specific configuration questions. Someone primarily interested in appearance and posing can compare the [companion collection](/shop) by material, weight and dimensions. A buyer interested in audio can investigate the separate voice-box option.
+A buyer interested in limited facial movement can use the expression-head listing as a starting point for specific configuration questions. Someone primarily interested in appearance and posing can compare the [companion collection](/shop/) by material, weight and dimensions. A buyer interested in audio can investigate the separate voice-box option.
 
 Write down the required experience in ordinary language before selecting a category. The answer should still make sense when the photograph is closed and the word AI is removed from the product name. Height, material, interaction, power, connectivity and support are the details that let you decide whether this particular figure fits your home and expectations.

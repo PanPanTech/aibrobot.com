@@ -25,7 +25,7 @@ faq:
 
 For an EU purchase, confirm the actual dispatch location, the exact adult-realistic configuration, the complete delivered-price breakdown and the terms that apply to your order. A body on an EU warehouse list is a starting point for that conversation. It leaves the fitted head, current stock, destination rules and electrical options to be checked before payment.
 
-AIB Robot's current catalog is for adults aged 18 and over. Its conventional companion bodies and its single expression-head configuration have different ordering conditions. Start with the [EU warehouse page](/in-stock-eu), then use the product's specification table to request a unit-specific confirmation. If an electronic head is essential, identify it in the first message so that a quote for a conventional body cannot be mistaken for the requested configuration.
+AIB Robot's current catalog is for adults aged 18 and over. Its conventional companion bodies and its single expression-head configuration have different ordering conditions. Start with the [EU warehouse page](/in-stock-eu/), then use the product's specification table to request a unit-specific confirmation. If an electronic head is essential, identify it in the first message so that a quote for a conventional body cannot be mistaken for the requested configuration.
 
 ## What an EU warehouse listing establishes
 
@@ -33,7 +33,7 @@ The warehouse information here comes from lists received in November 2026. The E
 
 Ask for confirmation that the pictured or proposed unit corresponds to that description. A warehouse may carry a body with a different head from the example photograph. Decide whether that pairing meets your requirements before accepting it. If the listed unit has sold, ask for a new proposal and lead time rather than assuming that a replacement will arrive under the original conditions.
 
-The [expression-head configuration](/ai-robots/wm-164-f-1068) is available to order. It is absent from the EU warehouse list used on this site. The conventional 164 cm body and the electronic configuration are separate listings with separate evidence about availability and specifications.
+The [expression-head configuration](/ai-robots/wm-164-f-1068/) is available to order. It is absent from the EU warehouse list used on this site. The conventional 164 cm body and the electronic configuration are separate listings with separate evidence about availability and specifications.
 
 ## Establish where the goods will actually begin their journey
 
@@ -56,7 +56,7 @@ If a quotation changes route after you approve it, request a revised breakdown. 
 
 The displayed USD figure price does not establish the amount you will spend to receive and set up the product. Ask for the confirmed body and head price, optional modules, packing or freight charges where applicable, and any amount payable to a carrier or authority. Record which entries are included, estimated or still awaiting confirmation.
 
-For the current catalog, STPE companion prices are shown at $2,199 as of 15 November 2026. Silicone companions use suggested retail from a list dated 4 October 2025. The expression-head configuration is shown at $3,099 as of 15 November 2026. These are dated references to compare with a current written quote. The [shipping page](/shipping) explains how the site confirms freight and availability.
+For the current catalog, STPE companion prices are shown at $2,199 as of 15 November 2026. Silicone companions use suggested retail from a list dated 4 October 2025. The expression-head configuration is shown at $3,099 as of 15 November 2026. These are dated references to compare with a current written quote. The [shipping page](/shipping/) explains how the site confirms freight and availability.
 
 A practical budget can have two totals. The first is the amount payable to the seller. The second adds charges payable elsewhere and the home equipment you actually need, such as a suitable support stand. Ask your payment provider about exchange rates and fees if you pay in another currency. A rounded conversion in a blog article would not establish the amount charged on your statement.
 
@@ -66,7 +66,7 @@ For example, a lower figure price from a made-to-order route may become the more
 
 The store's adult-only scope and minimum height do not establish legality across every EU member state. Check any unresolved product or import question with the relevant national authority or a qualified local adviser. Give an accurate description of the adult appearance and any electronics, using the version you intend to order.
 
-AIB Robot carries adult-realistic figures and excludes child-like styling and cartoon lines. We also decline inaccurate declarations or shipping arrangements intended to bypass a prohibition. Review the [adult products and destination-law guide](/blog/adult-products-and-the-law) before requesting delivery where the legal position is uncertain.
+AIB Robot carries adult-realistic figures and excludes child-like styling and cartoon lines. We also decline inaccurate declarations or shipping arrangements intended to bypass a prohibition. Review the [adult products and destination-law guide](/blog/adult-products-and-the-law/) before requesting delivery where the legal position is uncertain.
 
 For the final invoice, ask for enough detail to connect the physical goods with the accepted configuration. Save it together with the order confirmation and any customs correspondence. If a document contains an error, request a correction through the seller or responsible carrier rather than editing a submitted official document yourself.
 
@@ -84,13 +84,13 @@ Where EU distance-selling rules apply, online purchases generally have a 14-day 
 
 Faults and misdescription raise separate rights. Your Europe explains the EU minimum two-year legal guarantee for goods that fail to conform, subject to the applicable rules and potentially longer national protection. This legal protection differs from an optional commercial warranty. [Your Europe guarantees guidance](https://europa.eu/youreurope/citizens/consumers/shopping/guarantees/index_en.htm)
 
-Read the store's [returns policy](/returns) alongside those mandatory protections. Ask how damage is reported, which evidence is useful, and how any collection or return address will be agreed. Keep the packaging while an initial concern is being assessed. A defect report should describe the particular failure and identify the corresponding written specification.
+Read the store's [returns policy](/returns/) alongside those mandatory protections. Ask how damage is reported, which evidence is useful, and how any collection or return address will be agreed. Keep the packaging while an initial concern is being assessed. A defect report should describe the particular failure and identify the corresponding written specification.
 
 ## Prepare for the carton and the actual weight
 
 Ask whether delivery is to the building entrance, a doorstep or another confirmed point. Establish access restrictions, stairs, lift dimensions and a safe indoor unpacking area. The catalog includes bodies listed at 45 kg and 51 kg. Packaging adds to the load, and a long carton can be awkward even when its weight seems manageable.
 
-Arrange appropriate assistance or equipment before delivery. A stable padded surface should be ready so that you can inspect the figure without balancing it against furniture. Keep cutting tools away from the inner wrapping and preserve the labels and delivery paperwork. The [first-week guide](/blog/first-week-unboxing-and-setup) gives a staged inspection and setup workflow.
+Arrange appropriate assistance or equipment before delivery. A stable padded surface should be ready so that you can inspect the figure without balancing it against furniture. Keep cutting tools away from the inner wrapping and preserve the labels and delivery paperwork. The [first-week guide](/blog/first-week-unboxing-and-setup/) gives a staged inspection and setup workflow.
 
 Plain outer packaging is requested and confirmed with an order. The carrier's tracking descriptions and handling labels are separate matters. Discuss delivery notifications and the recipient's availability if privacy in a shared home is important. Accurate paperwork and a discreet exterior can be planned together.
 
@@ -100,7 +100,7 @@ For a voice module or expression head, obtain the supplied charger's input ratin
 
 The expression-head figure's body is posed by hand. The head's current overseas Wi-Fi operation needs version-specific confirmation. Ask which functions can be demonstrated, what network conditions were used, and which services or accounts are required. A conventional body dispatched from Europe gives no additional evidence about the electronic head's compatibility.
 
-The optional [AI voice box](/voice-box) is a separately described audio accessory. Identify it by name in the quote and request its own setup instructions. Keep its care and charging notes with the order file so that general body-cleaning guidance is not applied to electronic openings.
+The optional [AI voice box](/voice-box/) is a separately described audio accessory. Identify it by name in the quote and request its own setup instructions. Keep its care and charging notes with the order file so that general body-cleaning guidance is not applied to electronic openings.
 
 ## Send a request that can be answered precisely
 

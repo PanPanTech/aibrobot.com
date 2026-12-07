@@ -41,6 +41,7 @@ const jsonLd = [
 <Base
   title="AIB Robot — AI bionic and companion robots"
   description={SITE.description}
+  requireAge={false}
   jsonLd={jsonLd}
 >
   <section class="hero">
@@ -51,9 +52,9 @@ const jsonLd = [
         {SITE.legalName} is a category site for AI bionic and companion robots. What we can sell today is narrower than that aim. The AI figure is a non-walking expression head on a 164 cm F-cup body. The other figures are adult companion bodies — transitional products in this catalog, not walking household robots.
       </p>
       <div class="cluster" style="margin-top:2rem">
-        <a class="btn" href="/ai-robots">The AI figure</a>
-        <a class="btn btn-ghost" href="/shop">Browse the collection</a>
-        <a class="btn btn-ghost" href="/in-stock-us">US warehouse list</a>
+        <a class="btn" href="/ai-robots/">The AI figure</a>
+        <a class="btn btn-ghost" href="/shop/">Browse the collection</a>
+        <a class="btn btn-ghost" href="/in-stock-us/">US warehouse list</a>
       </div>
       <p class="fine" style="margin-top:1.5rem">
         {SKU_COUNT} adult figures, 157 cm and above. No child-like or anime lines. English-language store. Order requests only — no card payment on this site.
@@ -93,7 +94,7 @@ const jsonLd = [
             We do not publish a delivery-day range, and we do not publish how many units a warehouse holds. We will confirm whether a specific unit is still on the named list — and the final price — before you are asked to pay.
           </p>
           <p>
-            Shipping is requested as discreet, unmarked outer packaging. Return and withdrawal terms depend on the product, its condition and the law applicable to your order. The details are on our <a href="/shipping">shipping</a> and <a href="/returns">returns</a> pages.
+            Shipping is requested as discreet, unmarked outer packaging. Return and withdrawal terms depend on the product, its condition and the law applicable to your order. The details are on our <a href="/shipping/">shipping</a> and <a href="/returns/">returns</a> pages.
           </p>
         </div>
       </div>
@@ -107,11 +108,12 @@ const jsonLd = [
           <p class="kicker">Featured</p>
           <h2 class="mt-0">Figures we would start with.</h2>
         </div>
-        <a class="btn btn-ghost btn-sm" href="/shop">All {SKU_COUNT} figures</a>
+        <a class="btn btn-ghost btn-sm" href="/shop/">All {SKU_COUNT} figures</a>
       </div>
       <div class="grid-4" style="margin-top:1.5rem">
-        {featured.map((p) => <ProductCard product={p} />)}
+        {featured.map((p) => <ProductCard product={p} showMedia={false} />)}
       </div>
+      <p class="fine" style="margin-top:1rem">Product photography is shown inside the 18+ catalog and listing pages.</p>
       <div style="margin-top:2rem">
         <PriceDisclaimer short />
       </div>
@@ -138,12 +140,12 @@ const jsonLd = [
               This is a facial-expression head on a figure body. It does not walk, and the body is posed by hand. We do not promise that the expression and conversation features already work on US or EU home Wi-Fi. Connectivity is confirmed before dispatch.
             </p>
             <p>
-              The optional <a href="/voice-box">AI voice box</a> is a different product — $100, pending confirmation — and it does not depend on that Wi-Fi connection. Companion bodies elsewhere in the shop are not this robot.
+              The optional <a href="/voice-box/">AI voice box</a> is a different product — $100, pending confirmation — and it does not depend on that Wi-Fi connection. Companion bodies elsewhere in the shop are not this robot.
             </p>
           </div>
           <div class="cluster" style="margin-top:1.75rem">
-            <a class="btn" href="/ai-robots">The AI collection</a>
-            <a class="btn btn-ghost" href="/ai-robots/wm-164-f-1068">164 cm F-cup expression head</a>
+            <a class="btn" href="/ai-robots/">The AI collection</a>
+            <a class="btn btn-ghost" href="/ai-robots/wm-164-f-1068/">164 cm F-cup expression head</a>
           </div>
         </div>
       </div>
@@ -157,19 +159,19 @@ const jsonLd = [
           <p class="kicker">Transitional companions</p>
           <h3>Silicone, STPE, and a TPE request.</h3>
           <p class="muted">Silicone companions in this collection use 2025 suggested retail. STPE companions are listed at the current $2,199 price, beside $2,599. A TPE build can be requested and is priced on confirmation. These are companion figures, not walking robots.</p>
-          <p style="margin-top:1rem"><a href="/materials">Materials and finish →</a></p>
+          <p style="margin-top:1rem"><a href="/materials/">Materials and finish →</a></p>
         </div>
         <div>
           <p class="kicker">Care</p>
           <h3>Cleaning, powder, and what not to use.</h3>
           <p class="muted">A companion figure is a large, soft object that needs straightforward care. Keep water and powder off any electronic head or voice box.</p>
-          <p style="margin-top:1rem"><a href="/care">Care notes →</a></p>
+          <p style="margin-top:1rem"><a href="/care/">Care notes →</a></p>
         </div>
         <div>
           <p class="kicker">Trade</p>
           <h3>Inquiries for a shop or a studio.</h3>
           <p class="muted">If you buy for a shop or a studio, use the trade form. We confirm what we can from the public prices and warehouse lists on this site. We do not publish a trade price list.</p>
-          <p style="margin-top:1rem"><a href="/wholesale">Trade inquiry →</a></p>
+          <p style="margin-top:1rem"><a href="/wholesale/">Trade inquiry →</a></p>
         </div>
       </div>
     </div>
@@ -195,9 +197,9 @@ const jsonLd = [
               We ask for unmarked outer packaging. We will confirm the packing method with your order. We will not misdeclare the contents of a shipment, and we do not ship to jurisdictions where these products are prohibited.
             </p>
             <p>
-              Your name and address are used to fulfill an inquiry or an order. The details are in our <a href="/privacy">privacy</a> and <a href="/compliance">compliance</a> pages.
+              Your name and address are used to fulfill an inquiry or an order. The details are in our <a href="/privacy/">privacy</a> and <a href="/compliance/">compliance</a> pages.
             </p>
-            <a class="btn btn-ghost" href="/shipping" style="margin-top:0.5rem">Shipping and packing</a>
+            <a class="btn btn-ghost" href="/shipping/" style="margin-top:0.5rem">Shipping and packing</a>
           </div>
         </div>
       </div>
@@ -215,7 +217,7 @@ const jsonLd = [
           {posts.map((post) => {
             const slug = post.data.slug || post.id.replace(/\.mdx?$/, '');
             return (
-              <a class="blog-item" href={`/blog/${slug}`}>
+              <a class="blog-item" href={`/blog/${slug}/`}>
                 <div class="date">{post.data.date.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' })}</div>
                 <div>
                   <h2>{post.data.title}</h2>
@@ -226,7 +228,7 @@ const jsonLd = [
           })}
         </div>
       )}
-      <p style="margin-top:1.5rem"><a href="/blog">Visit the journal →</a></p>
+      <p style="margin-top:1.5rem"><a href="/blog/">Visit the journal →</a></p>
     </div>
   </section>
 </Base>

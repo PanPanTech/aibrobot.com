@@ -42,7 +42,7 @@ Consider a body that appeared on a list at the start of the month. By the time y
 | Options | Any options named in the record | Which requested additions can be supplied now |
 | Timing | A basis for an availability inquiry | Preparation, dispatch and transit for the destination |
 
-The separate [warehouse or made-to-order guide](/blog/in-stock-vs-made-to-order) helps choose your purchase path. Here the focus is the evidence needed to turn a dated warehouse entry into a current configuration.
+The separate [warehouse or made-to-order guide](/blog/in-stock-vs-made-to-order/) helps choose your purchase path. Here the focus is the evidence needed to turn a dated warehouse entry into a current configuration.
 
 ## Ask about the actual unit
 
@@ -74,7 +74,7 @@ The 164 cm F-cup STPE companion appears on the US and EU warehouse lists used by
 
 The 164 cm F-cup figure with expression head #1068 is a separate available-to-order product, listed at $3,099 as of 15 November 2026. It does not appear on those warehouse lists. An existing body with a similar description provides no current stock evidence for the expression-head configuration.
 
-Start an expression-head inquiry from its [own product page](/ai-robots/wm-164-f-1068). Its body material and current connectivity guidance need separate confirmation. Its body is posed by hand and cannot walk. A reconfirmation should preserve those product facts while answering the supply question.
+Start an expression-head inquiry from its [own product page](/ai-robots/wm-164-f-1068/). Its body material and current connectivity guidance need separate confirmation. Its body is posed by hand and cannot walk. A reconfirmation should preserve those product facts while answering the supply question.
 
 ## Confirm price and shipping with the stock answer
 
@@ -82,7 +82,7 @@ The public price and the actual unit need to meet in the same final offer. Silic
 
 Ask for the final figure-and-option breakdown and the freight quote for your destination. Freight depends on the actual origin, destination and unit weight. A body appearing in two regions can lead to different configurations or shipping arrangements that need evaluation.
 
-Keep net weight separate from the packed shipment information needed for delivery planning. Ask about any missing weight or dimensions that affect access to your home. Read the [shipping policy](/shipping) for destination charges, packing confirmation and accurate customs information.
+Keep net weight separate from the packed shipment information needed for delivery planning. Ask about any missing weight or dimensions that affect access to your home. Read the [shipping policy](/shipping/) for destination charges, packing confirmation and accurate customs information.
 
 ## Build a short confirmation record
 
@@ -98,6 +98,6 @@ If the requested unit has gone, compare any proposed alternative from the beginn
 
 You can ask whether the original configuration is available to order and what lead time currently applies. An estimate for a confirmed warehouse unit cannot be carried across to a configuration that still needs to be made. Ask for the arrangement specific to the new offer.
 
-Before accepting, compare the final record with the requirements that led you to the warehouse page. Confirm that any deadline, handling constraint or essential appearance detail remains satisfied. The [terms](/terms) explain written acceptance, and the [returns policy](/returns) explains why checking the configuration before purchase matters for intimate hygienic goods.
+Before accepting, compare the final record with the requirements that led you to the warehouse page. Confirm that any deadline, handling constraint or essential appearance detail remains satisfied. The [terms](/terms/) explain written acceptance, and the [returns policy](/returns/) explains why checking the configuration before purchase matters for intimate hygienic goods.
 
 A current answer should let you identify the figure you are comfortable receiving and the arrangement under which it will be supplied. Keep that record available for inspection on arrival so you can compare the delivered unit with the actual agreement.

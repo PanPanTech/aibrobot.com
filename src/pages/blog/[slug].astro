@@ -14,9 +14,9 @@ export async function getStaticPaths() {
 
 const { post, slug } = Astro.props;
 const { Content, headings } = await render(post);
-const publicGuide = ['ai-companion-robot-price', 'ai-companion-robot-wifi'].includes(slug);
-const hero = publicGuide ? undefined : post.data.hero;
-const image = publicGuide ? '/images/brand/icon-512.png' : (hero?.src ?? SITE.ogImage);
+const hasProductHero = post.data.hero?.src?.startsWith('/images/products/');
+const hero = hasProductHero ? undefined : post.data.hero;
+const image = '/images/brand/icon-512.png';
 const sections = headings.filter((heading) => heading.depth === 2);
 const modified = post.data.updatedDate;
 const updatedDate = modified?.toLocaleDateString('en-US', {
@@ -61,9 +61,9 @@ const relatedPosts = (await getCollection('blog'))
 <Base
   title={post.data.title}
   description={post.data.description}
-  requireAge={!publicGuide}
+  requireAge={false}
   image={image}
-  imageAlt={publicGuide ? 'AIB Robot logo' : hero?.alt}
+  imageAlt="AIB Robot logo"
   ogType="article"
   jsonLd={post.data.faq.length ? [jsonLd, faqJsonLd] : jsonLd}
 >
@@ -133,7 +133,7 @@ const relatedPosts = (await getCollection('blog'))
     <p style="margin-top:3.5rem">
       <a href="/blog/">← All essays</a>
       <span class="muted"> · </span>
-      <a href="/shop">The collection</a>
+      <a href="/shop/">The collection</a>
     </p>
   </article>
 </Base>

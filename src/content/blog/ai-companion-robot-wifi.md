@@ -22,7 +22,7 @@ faq:
     answer: "AIB Robot describes the separate voice box as independent of the expression head's home Wi-Fi connection. Confirm its exact audio functions, controls and power requirements before adding it to your order."
 ---
 
-Wi-Fi requirements depend on **the feature you want to use**. AIB Robot's [164 cm expression-head figure with head #1068](/ai-robots/wm-164-f-1068) is described as needing a working network for its facial-expression features. The public listing gives no assurance that its connected features already work on US or EU home Wi-Fi. The optional [voice box](/voice-box) is a separate audio accessory described as independent of that connection. A conventional posed figure can be posed manually.
+Wi-Fi requirements depend on **the feature you want to use**. AIB Robot's [164 cm expression-head figure with head #1068](/ai-robots/wm-164-f-1068/) is described as needing a working network for its facial-expression features. The public listing gives no assurance that its connected features already work on US or EU home Wi-Fi. The optional [voice box](/voice-box/) is a separate audio accessory described as independent of that connection. A conventional posed figure can be posed manually.
 
 ## Match the connection to the function
 
@@ -36,7 +36,7 @@ Ask about the specific behavior you expect to use after setup. Speech input, spo
 | Bluetooth | Listed alongside Wi-Fi | What can be paired and what does pairing enable? |
 | Optional voice box | Audio add-on described as independent of the head's home Wi-Fi connection | How is audio started, powered, stopped and adjusted? |
 
-In everyday use, a device can connect to the local router and still be unable to reach a particular internet service. Establish both parts of the setup. If successful interaction depends on an account or a service reachable from your country, obtain the name of that service and confirm its requirements. For the product scope and physical setup, see the [expression-head guide](/blog/ai-bionic-and-expression-robots).
+In everyday use, a device can connect to the local router and still be unable to reach a particular internet service. Establish both parts of the setup. If successful interaction depends on an account or a service reachable from your country, obtain the name of that service and confirm its requirements. For the product scope and physical setup, see the [expression-head guide](/blog/ai-bionic-and-expression-robots/).
 
 ## Check US or EU operation before dispatch
 
@@ -59,15 +59,15 @@ A demonstration should follow a normal session. Confirm that the device starts, 
 | Restart | The device reconnects using the documented method and repeats the essential interaction |
 | Assess an interruption | The test explicitly identifies what happens to the display, audio and expression functions |
 
-Ask to see a fresh spoken request rather than relying on a clip that starts midway through an interaction. If you need a particular language, include a simple everyday request in it. If you care about how quietly or quickly the system responds, ask for that test with sound recorded at a useful distance. For a separate voice box, ask for its own demonstration. The [voice box guide](/blog/ai-voice-box-guide) covers questions about controls, installation and power.
+Ask to see a fresh spoken request rather than relying on a clip that starts midway through an interaction. If you need a particular language, include a simple everyday request in it. If you care about how quietly or quickly the system responds, ask for that test with sound recorded at a useful distance. For a separate voice box, ask for its own demonstration. The [voice box guide](/blog/ai-voice-box-guide/) covers questions about controls, installation and power.
 
 ## Check the service and network settings
 
-Find out whether you need a separate service account and what information it collects. For a microphone or connected conversation service, request the specific privacy notice, who operates the service, whether conversations or saved questions are stored and how you can delete them or reset the device. Ask where account and device resets are documented. For an essential function, save the written service requirements with the order. The [cost guide](/blog/ai-companion-robot-price) explains where to record an account fee if one applies.
+Find out whether you need a separate service account and what information it collects. For a microphone or connected conversation service, request the specific privacy notice, who operates the service, whether conversations or saved questions are stored and how you can delete them or reset the device. Ask where account and device resets are documented. For an essential function, save the written service requirements with the order. The [cost guide](/blog/ai-companion-robot-price/) explains where to record an account fee if one applies.
 
 Use your router's encrypted Wi-Fi and up-to-date software while setting up connected equipment. The FTC also advises changing default router credentials and using a guest network to limit access to the main network. A separate network is an option if the device's instructions support it. If setup requires the phone and head to communicate locally, confirm whether network isolation would prevent that step. [Read the FTC's home Wi-Fi guidance](https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network).
 
-Check the physical installation at the same time. Ask what charger and power requirements apply to the supplied unit, where the microphone and controls are located and how to power down before storage or cleaning. Place the head according to its instructions and allow normal ventilation. Use the [first-week setup guide](/blog/first-week-unboxing-and-setup) to record the package condition and check the configuration before routine use.
+Check the physical installation at the same time. Ask what charger and power requirements apply to the supplied unit, where the microphone and controls are located and how to power down before storage or cleaning. Place the head according to its instructions and allow normal ventilation. Use the [first-week setup guide](/blog/first-week-unboxing-and-setup/) to record the package condition and check the configuration before routine use.
 
 ## Record what you see during the first setup
 
@@ -83,4 +83,4 @@ Name the exact feature and the destination so the seller can check the correct c
 
 > I'm considering the 164 cm F-cup figure with expression head #1068 for use in my country. I need spoken replies in English and the listed facial expressions on a home router. Please tell me the head and firmware version, supported router settings, any required app or account and the current setup procedure for my country. Can you demonstrate both features on the version quoted and explain what still works if internet access is lost? Please confirm what you can check before I pay and what you can verify before dispatch.
 
-Add any requirement you already know about, such as a phone hotspot, a separate guest network or use without a phone after initial setup. Ask about that requirement directly. If the reply confirms audio but leaves expressions unresolved, keep the expression line open and ask for a separate answer. The [buyer checklist](/blog/buyers-checklist-before-you-order) helps connect these confirmations to the order record.
+Add any requirement you already know about, such as a phone hotspot, a separate guest network or use without a phone after initial setup. Ask about that requirement directly. If the reply confirms audio but leaves expressions unresolved, keep the expression line open and ask for a separate answer. The [buyer checklist](/blog/buyers-checklist-before-you-order/) helps connect these confirmations to the order record.

@@ -31,7 +31,7 @@ const jsonLd = {
   audience: { '@type': 'PeopleAudience', suggestedMinAge: 18 },
   offers: {
     '@type': 'Offer',
-    url: new URL(`/products/${product.slug}`, SITE.url).toString(),
+    url: new URL(`/products/${product.slug}/`, SITE.url).toString(),
     priceCurrency: 'USD',
     price: price,
     priceValidUntil: '2026-12-31',
@@ -46,6 +46,7 @@ const jsonLd = {
 <Base
   title={product.title}
   description={product.summary}
+  requireAge={true}
   ogType="product"
   jsonLd={jsonLd}
 >

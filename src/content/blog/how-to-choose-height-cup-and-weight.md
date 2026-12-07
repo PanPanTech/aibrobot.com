@@ -38,7 +38,7 @@ The current AIB Robot companion catalog spans 157 to 175 cm, with published body
 | Shoulder, arm, leg, foot | Garment fit, shoes, support clearance | Measurements needed for the particular accessory |
 | Cup label | The catalog's description of a body | Full bust and underbust where available |
 
-Keep the [product collection](/shop) open while you compare. The goal is a short list of bodies whose dimensions and handling requirements work in your home.
+Keep the [product collection](/shop/) open while you compare. The goal is a short list of bodies whose dimensions and handling requirements work in your home.
 
 ## Height describes scale, not the whole shape
 
@@ -48,7 +48,7 @@ Height is still useful for planning. Measure the vertical clearance of the norma
 
 Check the route into that space. A doorway may be wide enough while the adjacent turn or staircase is restrictive. The shipping carton adds another set of dimensions. Request those dimensions when your home has a narrow entrance or limited unpacking room.
 
-A product photograph can show a pose you like, but it does not show the complete room used to create it. Ask how that pose is supported and whether any visible prop belongs to the order. The [posing and storage guide](/blog/posing-stands-and-storage) covers support separately.
+A product photograph can show a pose you like, but it does not show the complete room used to create it. Ask how that pose is supported and whether any visible prop belongs to the order. The [posing and storage guide](/blog/posing-stands-and-storage/) covers support separately.
 
 ## Use cup labels with the full measurement table
 
@@ -58,17 +58,17 @@ Some silicone companions in this collection are named by height and have a full 
 
 If you want a close-fitting top, request any missing underbust, shoulder, or arm measurement before purchasing it. If you want trousers, hips, waist, leg measurement, and the intended pose all matter. Begin with garments whose dimensions you can check and whose material is suitable for contact with the figure.
 
-A fitted photograph may involve pins, stretch fabric, or an outfit chosen specifically for the shoot. It should not be read as a standard retail size recommendation. The [wig, makeup, and clothing guide](/blog/wigs-makeup-and-surface-aftercare) also explains dye transfer and accessories.
+A fitted photograph may involve pins, stretch fabric, or an outfit chosen specifically for the shoot. It should not be read as a standard retail size recommendation. The [wig, makeup, and clothing guide](/blog/wigs-makeup-and-surface-aftercare/) also explains dye transfer and accessories.
 
 ## Compare examples from the current catalog
 
 | Listing | Height | Listed weight | Full bust | Hips |
 | --- | --- | --- | --- | --- |
-| [157 cm B-cup companion](/products/wm-157b) | 157 cm | 29 kg | 68 cm | 83 cm |
-| [159 cm C-cup companion](/products/wm-159c) | 159 cm | 36 kg | 83 cm | 90 cm |
-| [159 cm G-cup companion](/products/wm-159g) | 159 cm | 37 kg | 90 cm | 90 cm |
-| [163 cm H-cup companion](/products/wm-163h) | 163 cm | 51 kg | 96 cm | 113 cm |
-| [175 cm B-cup companion](/products/wm-175b) | 175 cm | 38 kg | 77 cm | 88 cm |
+| [157 cm B-cup companion](/products/wm-157b/) | 157 cm | 29 kg | 68 cm | 83 cm |
+| [159 cm C-cup companion](/products/wm-159c/) | 159 cm | 36 kg | 83 cm | 90 cm |
+| [159 cm G-cup companion](/products/wm-159g/) | 159 cm | 37 kg | 90 cm | 90 cm |
+| [163 cm H-cup companion](/products/wm-163h/) | 163 cm | 51 kg | 96 cm | 113 cm |
+| [175 cm B-cup companion](/products/wm-175b/) | 175 cm | 38 kg | 77 cm | 88 cm |
 
 These are the product references checked on 17 November 2026. Confirm the final configuration and its current measurements with the quotation.
 
@@ -102,7 +102,7 @@ The internal frame helps a figure hold a manually arranged pose. Its joint desig
 
 Standing feet, a standing system, and a separate support stand are different configuration details that should be named individually. A photograph of a standing figure does not show the complete method holding it in place.
 
-Record any essential support option in the inquiry. Ask which stand interface and handling method are approved for the exact body. Use the [skeleton and options guide](/blog/size-weight-and-internal-skeleton-options) to frame those questions.
+Record any essential support option in the inquiry. Ask which stand interface and handling method are approved for the exact body. Use the [skeleton and options guide](/blog/size-weight-and-internal-skeleton-options/) to frame those questions.
 
 Allow space for the stand base and any rear support. Furniture should be assessed against the total supported load and how the figure will contact it. The skin should not be trapped against a narrow edge or forced into an extreme pose simply to make the arrangement fit.
 
@@ -114,7 +114,7 @@ Next copy the candidate's height, weight, shoulders, hips, legs, and feet where 
 
 Then check the delivery route independently using the carton dimensions once supplied. Record door widths, staircase turns, and where the carton can be opened. Keep the packaging until inspection is complete and any transport concern is resolved.
 
-Finally review your normal routine. If every clothing change requires moving the figure across a room, choose a more convenient location or a body whose handling requirements suit the help available. The [first-week guide](/blog/first-week-unboxing-and-setup) connects delivery planning to inspection and setup.
+Finally review your normal routine. If every clothing change requires moving the figure across a room, choose a more convenient location or a body whose handling requirements suit the help available. The [first-week guide](/blog/first-week-unboxing-and-setup/) connects delivery planning to inspection and setup.
 
 ## A practical choice between two heights
 
@@ -128,6 +128,6 @@ Now compare the confirmed face, material, and complete price after those physica
 
 Some existing photographs include printed labels for a height, head, or skin tone. Where an overlay differs from the current page, send the discrepancy with your inquiry. Ask which body and head the quotation identifies and request current confirmation for the offered unit.
 
-Keep the photograph, specification, and order confirmation connected in your records. If a measurement is essential to your furniture or handling arrangement, ask for it explicitly and state why it matters. The [listing checklist](/blog/what-a-listing-should-show) explains the information a product page and quotation should provide.
+Keep the photograph, specification, and order confirmation connected in your records. If a measurement is essential to your furniture or handling arrangement, ask for it explicitly and state why it matters. The [listing checklist](/blog/what-a-listing-should-show/) explains the information a product page and quotation should provide.
 
 Once those details are resolved, save a copy of the final configuration and prepare the support before delivery. The useful size is the one that works in your space throughout ordinary ownership, including cleaning, dressing, storage, and any future move.

@@ -39,7 +39,7 @@ The connection determines whether that preference becomes a usable configuration
 | Hair and eyes | Changes care and included parts | Fitted hair type, eye option, and accessories |
 | Electronics | Adds control, power, and maintenance requirements | Exact module and complete configuration confirmation |
 
-Use the [materials guide](/blog/tpe-vs-stpe-vs-silicone) if you are still comparing silicone and elastomer terminology. The [collection](/shop) supplies the body references for an inquiry.
+Use the [materials guide](/blog/tpe-vs-stpe-vs-silicone/) if you are still comparing silicone and elastomer terminology. The [collection](/shop/) supplies the body references for an inquiry.
 
 ## Start with a supplied configuration
 
@@ -47,7 +47,7 @@ The simplest starting point is a head and body that can be confirmed as a suppli
 
 If a warehouse unit already exists, ask which head is fitted and whether the requested pairing would change that unit. A photograph may belong to an earlier sample configuration. Current confirmation should identify what will actually be dispatched.
 
-A custom pairing introduces questions about assembly, color, available components, and timing. Send your preferred result before treating it as an accepted option. The [warehouse and made-to-order guide](/blog/in-stock-vs-made-to-order) explains why stock status applies to a specific configuration.
+A custom pairing introduces questions about assembly, color, available components, and timing. Send your preferred result before treating it as an accepted option. The [warehouse and made-to-order guide](/blog/in-stock-vs-made-to-order/) explains why stock status applies to a specific configuration.
 
 Avoid ordering two loose parts on the assumption that a connector can be improvised later. A complete pairing gives you a clear basis for inspection, support, and care.
 
@@ -59,7 +59,7 @@ Ask whether any adapter is included, how the head is installed, and whether remo
 
 Also ask about movement limits. A head that rotates on one body's fitting may behave differently on another. Weight, clearance under the jaw, and the neck opening all matter to the complete assembly.
 
-If a fitting binds, rocks, or leaves an unexpected gap during setup, stop and photograph the issue. Apply the [inspection and returns process](/returns) before modifying parts. Grinding, gluing, or forcing a connector can make the original condition difficult to assess.
+If a fitting binds, rocks, or leaves an unexpected gap during setup, stop and photograph the issue. Apply the [inspection and returns process](/returns/) before modifying parts. Grinding, gluing, or forcing a connector can make the original condition difficult to assess.
 
 ## Confirm color with realistic expectations
 
@@ -67,7 +67,7 @@ Silicone and elastomer can respond differently to lighting and finish. A skin-to
 
 Ask for a photograph of the intended combination where one is available, ideally with the neck visible in even lighting. Keep the image as a configuration reference. Screen brightness and photography still limit how precisely you can judge a color match remotely.
 
-A high collar, scarf, or wig can conceal the neck in a promotional image. If the transition matters to you, request an unobstructed view before ordering. The [photo-reading guide](/blog/reading-photographs-and-overlays) explains how to use sample images alongside the specification.
+A high collar, scarf, or wig can conceal the neck in a promotional image. If the transition matters to you, request an unobstructed view before ordering. The [photo-reading guide](/blog/reading-photographs-and-overlays/) explains how to use sample images alongside the specification.
 
 Record any agreed color and finish in the quotation. This is especially useful when a named head is available in several tones or when an older photograph shows a different sample body.
 
@@ -79,7 +79,7 @@ For the elastomer body, follow its approved washing, drying, and finishing guida
 
 Material formulation matters beyond the label. Polymer manufacturer Avient describes TPE as a family of materials with application-specific formulations. That is useful context for requesting the finished figure's own care guidance. [Avient's material introduction](https://www.avient.com/resource-center/knowledge-base/article/beginner-s-guide-tpe)
 
-Use clean cloths for each task. Support the figure in a stable position before cleaning around the neck, and avoid letting liquid collect at an opening or fitting. The [general care page](/care) and [silicone care article](/blog/silicone-doll-care-and-longevity) provide the next steps.
+Use clean cloths for each task. Support the figure in a stable position before cleaning around the neck, and avoid letting liquid collect at an opening or fitting. The [general care page](/care/) and [silicone care article](/blog/silicone-doll-care-and-longevity/) provide the next steps.
 
 ## Plan hair, eyes, and clothing together
 
@@ -89,15 +89,15 @@ Implanted hair should be supported at the roots during gentle detangling. Wig ca
 
 Collars, necklaces, and zippers touch the neck transition. Choose clothing that can be fitted without dragging a sharp edge across either material. Avoid tightening an accessory to disguise an assembly problem.
 
-Keep cosmetics, adhesives, powder, and oil away from the connection. The [hair and makeup guide](/blog/wigs-makeup-and-surface-aftercare) addresses the surfaces around the face in more detail.
+Keep cosmetics, adhesives, powder, and oil away from the connection. The [hair and makeup guide](/blog/wigs-makeup-and-surface-aftercare/) addresses the surfaces around the face in more detail.
 
 ## Identify any electronic head by its own model
 
-The current expression-head figure has a dedicated [164 cm #1068 listing](/ai-robots/wm-164-f-1068). Its moving functions, control, power requirements, and body-material confirmation belong to that complete configuration.
+The current expression-head figure has a dedicated [164 cm #1068 listing](/ai-robots/wm-164-f-1068/). Its moving functions, control, power requirements, and body-material confirmation belong to that complete configuration.
 
 If you want electronic expressions, request the exact head version and the offered body together. A conventional silicone head's compatibility with a body does not establish compatibility for an electronic assembly.
 
-Also distinguish a requested [voice box](/voice-box) from the head assembly. Ask where it is fitted, which functions are included, and how care around its opening is performed. Record each component separately so the quotation describes the features you intended to buy.
+Also distinguish a requested [voice box](/voice-box/) from the head assembly. Ask where it is fitted, which functions are included, and how care around its opening is performed. Record each component separately so the quotation describes the features you intended to buy.
 
 ## Example of a useful pairing request
 

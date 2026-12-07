@@ -25,7 +25,7 @@ faq:
 
 A clear companion-figure or AI-robot listing identifies the item, the basis of its price, its documented capabilities and the availability checks still needed. Before paying, you should be able to connect those details to a written offer for the actual configuration. A category name, attractive image or warehouse badge cannot supply that complete record.
 
-Read a listing in two passes. First establish what the page offers. Then check which parts need a current answer for your destination and requested options. This article is an audit of the page and its evidence. The broader [buyer's checklist](/blog/buyers-checklist-before-you-order) covers your handling, delivery and ownership preparation.
+Read a listing in two passes. First establish what the page offers. Then check which parts need a current answer for your destination and requested options. This article is an audit of the page and its evidence. The broader [buyer's checklist](/blog/buyers-checklist-before-you-order/) covers your handling, delivery and ownership preparation.
 
 ## Identify the product before judging the offer
 
@@ -65,7 +65,7 @@ The expression-head product has no full body chart or net weight in the notes us
 
 The US and EU warehouse labels on this site refer to lists received in November 2026. They identify bodies that can be investigated as existing units. Current availability, head, skin and material are reconfirmed before payment.
 
-Look for that explanation near the stock label or through a clearly linked shipping policy. A listing also needs a separate path for products available to order, including how their configuration and lead time will be confirmed. The [availability guide](/blog/in-stock-vs-made-to-order) explains the practical difference.
+Look for that explanation near the stock label or through a clearly linked shipping policy. A listing also needs a separate path for products available to order, including how their configuration and lead time will be confirmed. The [availability guide](/blog/in-stock-vs-made-to-order/) explains the practical difference.
 
 The expression-head figure remains available to order even though a similarly sized companion appears on warehouse lists. An existing body and a separately configured electronic head require their own confirmation. Product identity should survive every stock label applied to it.
 
@@ -75,7 +75,7 @@ A product photograph should explain whether it shows an example pairing, a parti
 
 AIB Robot retains printed overlays on supplied photographs. Some overlays differ from the specification table. Read the table as the listed specification, then ask about any detail you intended to select from the image. The discrepancy should remain visible in your notes until it is resolved for the order.
 
-Clothing, wigs, props and supports need inclusion confirmation when they matter to the purchase. A close portrait can show the photographed face while leaving the body and material uncertain. Our [photograph guide](/blog/reading-photographs-and-overlays) provides a more detailed reading method.
+Clothing, wigs, props and supports need inclusion confirmation when they matter to the purchase. A close portrait can show the photographed face while leaving the body and material uncertain. Our [photograph guide](/blog/reading-photographs-and-overlays/) provides a more detailed reading method.
 
 ## Audit electronics through actual functions
 
@@ -89,9 +89,9 @@ Questions about languages, ongoing services, power and setup should receive curr
 
 A product page provides the basis for an inquiry. The accepted offer should then identify the buyer's selected figure, material, head and finish, optional components, destination and final cost. Any change made during correspondence should appear in the confirmed configuration.
 
-At AIB Robot, checkout is an order request. Card payments are not taken on these pages, and an inquiry bag entry creates no reservation. The [terms](/terms) explain written acceptance and payment arrangements. Keep your card details out of ordinary correspondence.
+At AIB Robot, checkout is an order request. Card payments are not taken on these pages, and an inquiry bag entry creates no reservation. The [terms](/terms/) explain written acceptance and payment arrangements. Keep your card details out of ordinary correspondence.
 
-Read shipping and returns before accepting. Check how freight is quoted, how the packing method is confirmed and what inspection process applies on arrival. A promise about remedy should connect to the [returns policy](/returns) and the particular accepted order.
+Read shipping and returns before accepting. Check how freight is quoted, how the packing method is confirmed and what inspection process applies on arrival. A promise about remedy should connect to the [returns policy](/returns/) and the particular accepted order.
 
 ## Save a record that another person could follow
 

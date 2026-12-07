@@ -37,7 +37,7 @@ The current AIB Robot collection includes silicone companions and bodies listed 
 | What needs careful checking? | Surface tack, oil transfer, dye, and handling | Exact formulation, care, and any durability claim | Paint, hair, seams, cleaning compatibility, and handling |
 | Does the name settle head compatibility? | Confirm the neck hardware | Confirm the neck hardware | Confirm the neck hardware |
 
-Prices refer to the configurations and dates above. Transport, accessories, current availability, and the confirmed head belong in your final quotation. Compare the [current collection](/shop) and the [ordering checklist](/blog/buyers-checklist-before-you-order) before deciding from a price difference.
+Prices refer to the configurations and dates above. Transport, accessories, current availability, and the confirmed head belong in your final quotation. Compare the [current collection](/shop/) and the [ordering checklist](/blog/buyers-checklist-before-you-order/) before deciding from a price difference.
 
 ## Understand what TPE tells you
 
@@ -47,7 +47,7 @@ For a buyer, the important consequence is variation. Two figures advertised as T
 
 The TPE care notes used for this collection call for mild, unscented cleaning or a product specifically recommended for the material, complete drying, and a light application of the recommended renewal powder when the surface is tacky. Renewal oil, where recommended, is a separate step for the condition identified in that care guidance. Adding more oil simply because a surface feels unusual can make the diagnosis harder.
 
-Ask for current instructions with your quotation. Keep those instructions with the order confirmation so you can refer to the same material and version later. The [elastomer care guide](/blog/caring-for-tpe-and-stpe) covers the routine in more detail.
+Ask for current instructions with your quotation. Keep those instructions with the order confirmation so you can refer to the same material and version later. The [elastomer care guide](/blog/caring-for-tpe-and-stpe/) covers the routine in more detail.
 
 ## Read STPE claims against the actual product
 
@@ -67,7 +67,7 @@ Surface feel is personal. A smooth portrait photograph communicates sculpt and l
 
 Silicone is commonly chosen by buyers who prefer its maintenance characteristics and available sculpts. Even so, clothing can transfer color, concentrated pressure can mark a soft surface, and careless handling can damage a joint or seam. Plan storage and support with the same care you would apply to an elastomer figure.
 
-The separate [silicone or STPE buying guide](/blog/silicone-or-stpe-how-to-choose) turns those differences into a practical shortlist. Use the [silicone care guide](/blog/silicone-doll-care-and-longevity) when you want the aftercare detail.
+The separate [silicone or STPE buying guide](/blog/silicone-or-stpe-how-to-choose/) turns those differences into a practical shortlist. Use the [silicone care guide](/blog/silicone-doll-care-and-longevity/) when you want the aftercare detail.
 
 ## Separate material from weight and construction
 
@@ -75,7 +75,7 @@ The same material can appear on bodies with very different proportions. In the c
 
 Weight also reflects the internal frame, body volume, and construction. It should come from the correct product specification. Using a material's reputation to predict the weight of an unlisted configuration risks choosing a body that will be difficult to move.
 
-Write down the net weight, the packaged weight when available, and the intended support arrangement. An electronic head or a changed body option may change what needs to be confirmed. The [height and weight guide](/blog/how-to-choose-height-cup-and-weight) explains how to compare real dimensions, while the [skeleton guide](/blog/size-weight-and-internal-skeleton-options) covers internal support.
+Write down the net weight, the packaged weight when available, and the intended support arrangement. An electronic head or a changed body option may change what needs to be confirmed. The [height and weight guide](/blog/how-to-choose-height-cup-and-weight/) explains how to compare real dimensions, while the [skeleton guide](/blog/size-weight-and-internal-skeleton-options/) covers internal support.
 
 ## Compare the head and body separately
 
@@ -83,7 +83,7 @@ A silicone head on a TPE or STPE body is a hybrid configuration. It may offer th
 
 Care follows the component. A body renewal product can reach the neck during handling, so keep the head protected while treating the body. Hair adhesive, cosmetics, and cleaners also need to be compatible with the surface they touch. One bottle advertised for a broad category should not be assumed suitable for every attached component.
 
-If you are considering a hybrid, send the body page and the desired head reference together. Ask which head arrives fitted, which parts are removable, and whether instructions cover separation and reassembly. Read the [hybrid head and body guide](/blog/hybrid-silicone-head-and-tpe-body) before ordering loose parts.
+If you are considering a hybrid, send the body page and the desired head reference together. Ask which head arrives fitted, which parts are removable, and whether instructions cover separation and reassembly. Read the [hybrid head and body guide](/blog/hybrid-silicone-head-and-tpe-body/) before ordering loose parts.
 
 ## Evaluate durability without inventing a lifespan
 
@@ -93,7 +93,7 @@ If a seller quotes a multiple of another material's durability, ask which proper
 
 For your own records, photograph the surface at arrival in even light. Keep the approved product names and note any change before applying a new treatment. This gives aftercare support something useful to assess if a patch becomes sticky, discolored, or damaged.
 
-The order's written defect and remedy terms remain important alongside material choice. Review the [returns process](/returns) before beginning a repair, and send photographs when a new issue needs assessment.
+The order's written defect and remedy terms remain important alongside material choice. Review the [returns process](/returns/) before beginning a repair, and send photographs when a new issue needs assessment.
 
 ## A practical two-figure comparison
 
@@ -111,4 +111,4 @@ Send links to the two bodies you are considering, the head reference, destinatio
 
 Ask for the material of each component, confirmed net weight, supplied care instructions, included accessories, and complete price. If any description conflicts with an image overlay or an older note, identify it explicitly so it can be resolved in the order confirmation.
 
-For the expression-head model, ask for its own material and weight confirmation. Its electronic functions, charging guidance, and overseas network questions require a separate review through the [AI robot collection](/ai-robots). A body material decision is only one part of choosing that product.
+For the expression-head model, ask for its own material and weight confirmation. Its electronic functions, charging guidance, and overseas network questions require a separate review through the [AI robot collection](/ai-robots/). A body material decision is only one part of choosing that product.

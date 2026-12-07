@@ -29,9 +29,9 @@ The body material, surface paint, hair attachment, eyes and internal skeleton ne
 
 ## Identify what you are caring for
 
-Save the material confirmation, fitted head details and supplied care instructions with the order. A silicone head can be paired with a different body material. That combination needs separate instructions for each surface. Read the [hybrid-head guide](/blog/hybrid-silicone-head-and-tpe-body) if your chosen configuration has mixed materials.
+Save the material confirmation, fitted head details and supplied care instructions with the order. A silicone head can be paired with a different body material. That combination needs separate instructions for each surface. Read the [hybrid-head guide](/blog/hybrid-silicone-head-and-tpe-body/) if your chosen configuration has mixed materials.
 
-For the current expression-head figure, the notes differ about the body material. Obtain a unit-specific confirmation before adopting a silicone routine. The head contains electronics and moving mechanisms that need their own instructions even if some of its external skin is silicone. The [AI product page](/ai-robots/wm-164-f-1068) records the current configuration limits.
+For the current expression-head figure, the notes differ about the body material. Obtain a unit-specific confirmation before adopting a silicone routine. The head contains electronics and moving mechanisms that need their own instructions even if some of its external skin is silicone. The [AI product page](/ai-robots/wm-164-f-1068/) records the current configuration limits.
 
 ## Plan a cleaning session around the weight
 
@@ -50,7 +50,7 @@ Check the neck, shoulders, fingers, knees and resting surfaces before cleaning. 
 
 ## Clean gently and remove residue
 
-Use the product's approved silicone cleaner, or the gentle method specified in its care sheet. Lukewarm water and a soft cloth are part of the routine described on this site's [care page](/care). Follow the cleaner's directions for dilution and removal. Work in sections, keeping the figure stable and protecting openings from runoff.
+Use the product's approved silicone cleaner, or the gentle method specified in its care sheet. Lukewarm water and a soft cloth are part of the routine described on this site's [care page](/care/). Follow the cleaner's directions for dilution and removal. Work in sections, keeping the figure stable and protecting openings from runoff.
 
 Rinse or remove the cleaner as directed, then pat dry. Check beneath the torso and around folds before dressing. Avoid twisting the surface or holding an unsupported limb away from the body to reach underneath. Reposition the whole figure with appropriate support instead.
 
@@ -66,7 +66,7 @@ Use one approved method at a time. Combining household chemicals or applying a s
 
 Inspect clothing on the inside, especially dark elastic, synthetic trim, printed areas and metal fasteners. Choose light, colour-fast fabrics and remove a new outfit periodically to check the contact areas. A washed garment can still transfer colour during prolonged contact. Store jewellery separately so its edges cannot rest against the surface.
 
-Makeup and adhesive products need approval for the actual finish. Ask how the product should be removed before applying it. A cosmetic that looks good in a photograph is of limited use if its removal requires a solvent unsuitable for the figure. The [hair and makeup guide](/blog/wigs-makeup-and-surface-aftercare) covers those accessory decisions.
+Makeup and adhesive products need approval for the actual finish. Ask how the product should be removed before applying it. A cosmetic that looks good in a photograph is of limited use if its removal requires a solvent unsuitable for the figure. The [hair and makeup guide](/blog/wigs-makeup-and-surface-aftercare/) covers those accessory decisions.
 
 Keep the figure out of direct sunlight and away from heaters or a hot car. A comfortable storage room also needs clean supports with broad contact areas. Check the surface touching a chair edge, stand fitting, heel support or folded limb. The weight should be carried by an approved arrangement with adequate capacity.
 
@@ -76,12 +76,12 @@ A useful record describes the condition you can actually observe. Keep a few dat
 
 For example, suppose a pale shadow appears beneath a new dark waistband. Remove the garment, photograph the affected surface and use only the normal approved cleaning method. Ask for guidance before trying a stain-removal compound. Scrubbing through the pigment or layering unapproved chemicals can leave a larger problem than the original mark.
 
-A loose joint or opening seam needs a different report. Record where movement changed and avoid repeatedly testing the failure. Send photographs and the order reference through the agreed contact process. The [returns policy](/returns) explains how suspected factory defects and arrival damage are assessed. It does not provide an invented lifespan guarantee.
+A loose joint or opening seam needs a different report. Record where movement changed and avoid repeatedly testing the failure. Send photographs and the order reference through the agreed contact process. The [returns policy](/returns/) explains how suspected factory defects and arrival damage are assessed. It does not provide an invented lifespan guarantee.
 
 ## Store for the next handling session
 
 Before a long pause, clean and dry the figure according to its instructions. Choose a supported, relaxed pose and a suitable breathable cover. Keep dyes, sharp edges and heavy objects away from the surface. Follow any separate storage guidance for an electronic module or charger.
 
-When bringing the figure out again, inspect the underside and contact points before moving it into a new pose. Check hair attachments, fingers and accessory fittings, then dress it in clean suitable clothing. Revisit the [posing and storage guide](/blog/posing-stands-and-storage) if the existing arrangement leaves pressure on a small area or makes safe handling difficult.
+When bringing the figure out again, inspect the underside and contact points before moving it into a new pose. Check hair attachments, fingers and accessory fittings, then dress it in clean suitable clothing. Revisit the [posing and storage guide](/blog/posing-stands-and-storage/) if the existing arrangement leaves pressure on a small area or makes safe handling difficult.
 
-The silicone companions in the catalog have model-specific specifications and dated price references. Choose among them using the confirmed weight, material and support requirements. A manageable body and a repeatable routine are practical parts of the purchase decision, alongside appearance. The [materials guide](/materials) and [collection](/shop?line=silicone) provide the starting points for that comparison.
+The silicone companions in the catalog have model-specific specifications and dated price references. Choose among them using the confirmed weight, material and support requirements. A manageable body and a repeatable routine are practical parts of the purchase decision, alongside appearance. The [materials guide](/materials/) and [collection](/shop/?line=silicone) provide the starting points for that comparison.

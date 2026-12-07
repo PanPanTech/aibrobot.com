@@ -36,7 +36,7 @@ In the current AIB Robot catalog, silicone companions use suggested-retail refer
 | A manageable care routine | Approved cleaning, drying, renewal, and clothing guidance | Which products should I use for this head and body? |
 | A defined budget or time frame | Complete quotation and actual stock or production status | What is included, and which details are still being confirmed? |
 
-Start with the [collection](/shop), choose a small number of bodies, and keep their product links together. The [materials overview](/blog/tpe-vs-stpe-vs-silicone) explains the terminology. This guide concentrates on turning that information into an order you can compare.
+Start with the [collection](/shop/), choose a small number of bodies, and keep their product links together. The [materials overview](/blog/tpe-vs-stpe-vs-silicone/) explains the terminology. This guide concentrates on turning that information into an order you can compare.
 
 ## First decide where the figure will live
 
@@ -46,7 +46,7 @@ Measure the narrowest doorway and the tightest turn between delivery and storage
 
 A tall body does not automatically weigh more than every shorter one. The current catalog lists a 175 cm silicone companion at 38 kg, while a 163 cm H-cup STPE companion is listed at 51 kg. The proportions and construction matter. These examples show why you should compare each figure's actual weight.
 
-Keep privacy in the plan as well. If you want a cover or a private storage area, measure it before ordering. A convenient everyday position reduces unnecessary moving and makes care more manageable. The [height and weight guide](/blog/how-to-choose-height-cup-and-weight) provides a measurement worksheet.
+Keep privacy in the plan as well. If you want a cover or a private storage area, measure it before ordering. A convenient everyday position reduces unnecessary moving and makes care more manageable. The [height and weight guide](/blog/how-to-choose-height-cup-and-weight/) provides a measurement worksheet.
 
 ## Compare the bodies at the same level of detail
 
@@ -66,7 +66,7 @@ The elastomer guidance used on this site includes mild cleaning, thorough drying
 
 Silicone companions use care products intended for the finished silicone surface. Their painted areas and hair attachments also deserve attention. If your preferred routine involves minimal surface finishing, compare the actual supplied guidance for both candidates before assuming that a material name settles the question.
 
-It helps to imagine an ordinary care session. Where will the figure rest? Can you reach all the relevant surfaces without an awkward lift? Where can it dry fully? The [elastomer care article](/blog/caring-for-tpe-and-stpe) and [silicone care article](/blog/silicone-doll-care-and-longevity) explain those tasks separately.
+It helps to imagine an ordinary care session. Where will the figure rest? Can you reach all the relevant surfaces without an awkward lift? Where can it dry fully? The [elastomer care article](/blog/caring-for-tpe-and-stpe/) and [silicone care article](/blog/silicone-doll-care-and-longevity/) explain those tasks separately.
 
 ## Ask about feel and durability in useful terms
 
@@ -82,7 +82,7 @@ A claimed number of years is less helpful than instructions for the daily condit
 
 The head in a supplied photograph may be an example pairing. Record the head you want, whether it is silicone or another material, its hair type, and the fitted neck connection. Ask whether the quoted unit already has that configuration or requires a separate order.
 
-A silicone head on an elastomer body can be an available hybrid, but the exact pairing still needs confirmation. Skin tone, neck size, head weight, and connection hardware can affect the result. The [hybrid guide](/blog/hybrid-silicone-head-and-tpe-body) explains the information to request.
+A silicone head on an elastomer body can be an available hybrid, but the exact pairing still needs confirmation. Skin tone, neck size, head weight, and connection hardware can affect the result. The [hybrid guide](/blog/hybrid-silicone-head-and-tpe-body/) explains the information to request.
 
 Hair is a useful example of a visible option that should be itemized. The silicone options sheet dated 4 October 2025 lists implanted hair at an additional $150 and implanted real hair at an additional $280. These are historical option references, subject to current availability and quotation. A wig shown in a photograph should also be confirmed as included.
 
@@ -96,7 +96,7 @@ Request current quotations for the same destination, preferred head, hair option
 
 Keep the price type and date visible in your notes. An older suggested-retail number and a current advertised figure do not by themselves establish a material cost comparison. The current written offer for a complete configuration is the figure relevant to your decision.
 
-Also review the [returns process](/returns). A selection that is difficult to handle or different from your personal preference after a sound delivery creates a different situation from a defect. Resolve measurements, appearance, and configuration questions while you can still change the proposed order.
+Also review the [returns process](/returns/). A selection that is difficult to handle or different from your personal preference after a sound delivery creates a different situation from a defect. Resolve measurements, appearance, and configuration questions while you can still change the proposed order.
 
 ## Treat warehouse and made-to-order choices explicitly
 
@@ -104,7 +104,7 @@ A warehouse list is a starting point for a stock inquiry. Ask which body, head, 
 
 A made-to-order configuration may offer different choices, with its own confirmation and production process. A desired head change should be checked with the same care as any other option. Availability of a body does not establish availability of every combination.
 
-If timing matters, explain the date you have in mind and request a realistic response for each candidate. Compare the answers on the same basis, including configuration confirmation, production where applicable, transport, and inspection. The [warehouse versus made-to-order guide](/blog/in-stock-vs-made-to-order) explains the distinction.
+If timing matters, explain the date you have in mind and request a realistic response for each candidate. Compare the answers on the same basis, including configuration confirmation, production where applicable, transport, and inspection. The [warehouse versus made-to-order guide](/blog/in-stock-vs-made-to-order/) explains the distinction.
 
 Keep a second choice only if it genuinely meets your requirements. Switching to a body you cannot handle simply because it appears on a stock list creates an avoidable problem after delivery.
 
@@ -112,9 +112,9 @@ Keep a second choice only if it genuinely meets your requirements. Switching to 
 
 The expression-head figure has its own listing and technical questions. It is listed at 164 cm with head #1068, and its supplied material descriptions require confirmation. Its weight should be obtained for that specific configuration.
 
-If you want moving expressions, use the [AI robot page](/ai-robots/wm-164-f-1068) to begin a separate comparison of head functions, control, charging, network behavior, and included parts. A material decision for a conventional companion body cannot settle those electronic questions.
+If you want moving expressions, use the [AI robot page](/ai-robots/wm-164-f-1068/) to begin a separate comparison of head functions, control, charging, network behavior, and included parts. A material decision for a conventional companion body cannot settle those electronic questions.
 
-Likewise, the optional [voice box](/voice-box) is an audio add-on with its own confirmed compatibility. Include it in the inquiry only if you want that feature, and ask how it affects the complete order.
+Likewise, the optional [voice box](/voice-box/) is an audio add-on with its own confirmed compatibility. Include it in the inquiry only if you want that feature, and ask how it affects the complete order.
 
 ## A short request that moves the decision forward
 

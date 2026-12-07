@@ -25,7 +25,7 @@ faq:
 
 The AI voice box offered by AIB Robot is an optional audio add-on priced at $100, pending confirmation. It can be requested with a companion figure, with fitting and current availability checked before payment. Its published description establishes spoken audio and independence from the expression head's home Wi-Fi connection. It establishes no particular voice library, battery runtime or conversation feature set.
 
-Buy the module for a function you can describe and confirm. The word AI can refer to very different products in this category, so an audio option deserves the same attention to power, controls and support as any other electronic accessory. The [expression-head guide](/blog/ai-bionic-and-expression-robots) addresses the figure with a moving face. Check the [Wi-Fi guide](/blog/ai-companion-robot-wifi) if your order depends on connected features.
+Buy the module for a function you can describe and confirm. The word AI can refer to very different products in this category, so an audio option deserves the same attention to power, controls and support as any other electronic accessory. The [expression-head guide](/blog/ai-bionic-and-expression-robots/) addresses the figure with a moving face. Check the [Wi-Fi guide](/blog/ai-companion-robot-wifi/) if your order depends on connected features.
 
 ## Identify the audio option you mean
 
@@ -76,11 +76,11 @@ Treat the figure, audio option and freight as separate amounts. The current publ
 
 As an arithmetic example, a figure shown at $1,950 plus a $100 voice box produces a $2,050 figure-and-option subtotal before freight or other confirmed charges. That calculation is illustrative. It becomes an actual offer only after configuration, fitting, availability and the final price are agreed in writing.
 
-Ask whether any ongoing service, replacement component or accessory purchase is required. The voice-box description provides no established recurring-fee schedule. Record the answer for your configuration rather than borrowing costs from another audio or AI product. The [listing guide](/blog/what-a-listing-should-show) explains how to keep dated prices and final quotations together.
+Ask whether any ongoing service, replacement component or accessory purchase is required. The voice-box description provides no established recurring-fee schedule. Record the answer for your configuration rather than borrowing costs from another audio or AI product. The [listing guide](/blog/what-a-listing-should-show/) explains how to keep dated prices and final quotations together.
 
 ## Make a precise inquiry
 
-Start from the figure you want, then add the module as a named option. On the product page, select the voice box when adding the figure to the inquiry bag, or describe it in the [contact form](/contact). Include the body identifier, chosen material, destination and any essential audio requirement.
+Start from the figure you want, then add the module as a named option. On the product page, select the voice box when adding the figure to the inquiry bag, or describe it in the [contact form](/contact/). Include the body identifier, chosen material, destination and any essential audio requirement.
 
 A clear request might say that you are interested in the 165 cm silicone companion, want the optional $100 voice box, and need confirmation of its fitting, power arrangement and controls. Add that you would like the current operating notes and a breakdown of any fitting cost. That message gives the seller specific points to answer.
 
@@ -90,7 +90,7 @@ Keep the response with your order record. The inquiry bag keeps your selections 
 
 Your confirmed body material still determines the figure's care routine. The audio module adds electronic openings, seams or access points that need their own instructions. Keep cleaning water, oils and powder away from those areas, and ask whether a component must be removed before a particular cleaning task.
 
-Avoid assuming that the body and electronics share a water-resistance rating. No such rating is established on the voice-box page. Obtain the supplied guidance for both parts before using sprays or washing near the fitting. Our [care page](/care) provides a starting point for the figure, and the module's instructions should resolve the electronic details.
+Avoid assuming that the body and electronics share a water-resistance rating. No such rating is established on the voice-box page. Obtain the supplied guidance for both parts before using sprays or washing near the fitting. Our [care page](/care/) provides a starting point for the figure, and the module's instructions should resolve the electronic details.
 
 When storing a dressed figure, consider whether fabric presses against a switch or obstructs access needed for safe operation. Follow the supplied guidance on power and storage. If there are no instructions for an important situation, ask before experimenting. A short question before cleaning is easier to resolve than an accessory damaged by an unsuitable method.
 
@@ -100,7 +100,7 @@ Check the written configuration against the delivered contents. Record whether t
 
 Carry out only the basic operating steps described for your module. A useful report describes the action you took and the result, such as that the documented power step produced no indication or audio. Include the module identifier if available. Avoid dismantling electronics or applying a different power supply to investigate a fault.
 
-A voice box that is dead on arrival, or fails to meet the configuration confirmed in writing, belongs in the defect process. Contact us promptly. The [returns policy](/returns) describes inspection and an appropriate repair, replacement, partial refund or other agreed remedy. This guide adds no fixed remedy or separate warranty period.
+A voice box that is dead on arrival, or fails to meet the configuration confirmed in writing, belongs in the defect process. Contact us promptly. The [returns policy](/returns/) describes inspection and an appropriate repair, replacement, partial refund or other agreed remedy. This guide adds no fixed remedy or separate warranty period.
 
 ## Keep the confirmation useful over time
 

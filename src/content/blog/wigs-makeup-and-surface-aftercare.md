@@ -38,7 +38,7 @@ A finished photograph may include a sample head, separate wig, clothing, jewelry
 | Eyes and lashes | Whether removal or adjustment is intended | Follow the exact head instructions |
 | Electronic head or voice box | Openings, seams, and power guidance | Keep styling materials away from components and connectors |
 
-Start with the [care page](/care) and [materials guide](/blog/tpe-vs-stpe-vs-silicone) if the head and body's care requirements are still unclear.
+Start with the [care page](/care/) and [materials guide](/blog/tpe-vs-stpe-vs-silicone/) if the head and body's care requirements are still unclear.
 
 ## Confirm what the hair actually is
 
@@ -78,7 +78,7 @@ Avoid treating a tight hairstyle as harmless because it looks neat. Elastic band
 
 Keep liquid controlled around the scalp, eyes, and neck. An electronic head needs particular care around openings and internal components. If the hair requires treatment that seems to conflict with the head instructions, resolve the question with support before proceeding.
 
-Photograph unusual shedding or a change at the hairline while it can still be assessed. The [returns process](/returns) explains how to raise a defect concern before attempting a repair or re-rooting.
+Photograph unusual shedding or a change at the hairline while it can still be assessed. The [returns process](/returns/) explains how to raise a defect concern before attempting a repair or re-rooting.
 
 ## Protect the painted face when changing makeup
 
@@ -98,15 +98,15 @@ Ask for the correct method before touching a fitted eye or lash. Work with clean
 
 If an eye moves unexpectedly, a lash loosens, or a component binds, stop and document it. A close photograph of the area and the head reference helps support provide a suitable response.
 
-The [hybrid head guide](/blog/hybrid-silicone-head-and-tpe-body) is useful when the face and body use different materials. Keep the care instructions for each component identifiable.
+The [hybrid head guide](/blog/hybrid-silicone-head-and-tpe-body/) is useful when the face and body use different materials. Keep the care instructions for each component identifiable.
 
 ## Keep electronic openings clear during styling
 
-The [expression-head figure](/ai-robots/wm-164-f-1068) includes electronic components that need their own care and power guidance. Powder, oils, makeup, and water should be controlled around the display, microphone, speakers, seams, and connectors.
+The [expression-head figure](/ai-robots/wm-164-f-1068/) includes electronic components that need their own care and power guidance. Powder, oils, makeup, and water should be controlled around the display, microphone, speakers, seams, and connectors.
 
 Turn the unit off for care as directed, and follow its instructions before disconnecting any component. Protect openings while treating nearby surfaces using only the approved method.
 
-The optional [voice box](/voice-box) also needs its opening and connections protected during body care. Identify its location before applying a renewal product or fitting an outfit.
+The optional [voice box](/voice-box/) also needs its opening and connections protected during body care. Identify its location before applying a renewal product or fitting an outfit.
 
 If liquid or residue reaches an electronic area, stop the styling task and request guidance before charging or testing. Record the product used and where it reached so the issue can be assessed accurately.
 
@@ -116,7 +116,7 @@ A freshly styled face can draw attention away from a dark collar, tight bracelet
 
 Choose clean, fully dry clothing and inspect the contact areas regularly. Light, color-fast fabric is a sensible starting point. A clean cloth test can reveal loose pigment, while prolonged contact with the actual material can behave differently.
 
-Keep metal fasteners and pins from pressing into the soft skin. Remove tight accessories for longer storage where the care instructions recommend it. The [posing and storage guide](/blog/posing-stands-and-storage) explains support and contact points.
+Keep metal fasteners and pins from pressing into the soft skin. Remove tight accessories for longer storage where the care instructions recommend it. The [posing and storage guide](/blog/posing-stands-and-storage/) explains support and contact points.
 
 ## A simple styling session
 

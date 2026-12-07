@@ -50,7 +50,7 @@ On some 164 cm F-cup companion and expression-head photographs, the printed over
 
 Keep the discrepancy precise. Save the image and write down the conflicting detail, such as the printed height and the listed height. Ask which body is being offered and request confirmation of the dimension that affects your decision. Avoid resolving a conflict by choosing whichever number you prefer.
 
-If the written answer changes the product configuration, check the associated price, material and availability again. A different body can affect more than the label. Our [listing guide](/blog/what-a-listing-should-show) explains how to follow those changes into a complete offer.
+If the written answer changes the product configuration, check the associated price, material and availability again. A different body can affect more than the label. Our [listing guide](/blog/what-a-listing-should-show/) explains how to follow those changes into a complete offer.
 
 ## Treat a sample head as a starting point
 
@@ -70,7 +70,7 @@ Color can also shift through white balance and image adjustments. Adobe explains
 
 A different-looking color across two images does not establish that one is deceptive or that the material changed. Ask whether they show the same body, head and finish and whether the lighting differs. Where a surface detail matters, request a suitable view if available.
 
-A photograph also cannot establish softness, weight or the care routine. Those require the material description, measurements and supplied instructions. Use the [materials page](/materials) to understand the available material labels, then confirm the one chosen for your order.
+A photograph also cannot establish softness, weight or the care routine. Those require the material description, measurements and supplied instructions. Use the [materials page](/materials/) to understand the available material labels, then confirm the one chosen for your order.
 
 ## Check clothing, props and supports separately
 
@@ -78,7 +78,7 @@ An outfit can change the apparent body proportions and hide a joint or seam. Loo
 
 The pictured clothing, wig, jewelry, magazine or support may have been used for styling. Ask whether any such item is included rather than relying on its presence in the frame. Record an agreed inclusion in the same order confirmation as the body and head.
 
-Do not use a photographed outfit as a care instruction. Unstable dyes can stain elastomer surfaces, and the suitability of clothing needs its own assessment. Check the [care guidance](/care) before leaving clothing in contact with the figure for extended periods.
+Do not use a photographed outfit as a care instruction. Unstable dyes can stain elastomer surfaces, and the suitability of clothing needs its own assessment. Check the [care guidance](/care/) before leaving clothing in contact with the figure for extended periods.
 
 A pose likewise needs the right support and joint handling. A standing or seated photograph establishes the position used for that image. It provides no instruction to balance the figure unattended or force a joint to recreate the pose.
 
@@ -88,7 +88,7 @@ A still image cannot demonstrate conversation quality, facial movement or batter
 
 The expression-head listing describes limited head and neck motion on a body that is posed by hand. It cannot walk. Its body photographs use example pairings, while diagrams supplied with the head have a different explanatory role. Read the current product description for capability limits.
 
-If a demonstration prompted your inquiry, identify the model and the function shown. Ask whether that function belongs to the configuration being offered. A product photograph and a video of a different electronic system should not become a combined feature list in your notes. The [expression-head guide](/blog/ai-bionic-and-expression-robots) explains the documented scope.
+If a demonstration prompted your inquiry, identify the model and the function shown. Ask whether that function belongs to the configuration being offered. A product photograph and a video of a different electronic system should not become a combined feature list in your notes. The [expression-head guide](/blog/ai-bionic-and-expression-robots/) explains the documented scope.
 
 ## Use a repeatable three-pass review
 

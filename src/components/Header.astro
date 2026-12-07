@@ -2,8 +2,9 @@
 import { SITE, NAV } from '../data/site';
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 function current(href: string) {
-  if (href === '/') return path === '/';
-  return path === href || path.startsWith(href + '/');
+  const normalized = href.replace(/\/$/, '') || '/';
+  if (normalized === '/') return path === '/';
+  return path === normalized || path.startsWith(normalized + '/');
 }
 ---
 <header class="site-header">
@@ -15,7 +16,7 @@ function current(href: string) {
       ))}
     </nav>
     <div class="header-actions">
-      <a class="cart-link" href="/cart">
+      <a class="cart-link" href="/cart/">
         Inquiry bag
         <span class="cart-count" data-cart-count data-count="0" aria-live="polite">0</span>
       </a>

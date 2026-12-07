@@ -5,7 +5,7 @@ import { PRICE_DISCLAIMER_SHORT } from '../data/site';
 
 interface Props { product: Product; }
 const { product: p } = Astro.props;
-const href = p.collection === 'ai-robot' ? `/ai-robots/${p.slug}` : `/products/${p.slug}`;
+const href = p.collection === 'ai-robot' ? `/ai-robots/${p.slug}/` : `/products/${p.slug}/`;
 const defaultPrice = p.prices[p.defaultMaterial] ?? Object.values(p.prices)[0] ?? 0;
 ---
 <form
@@ -59,7 +59,7 @@ const defaultPrice = p.prices[p.defaultMaterial] ?? Object.values(p.prices)[0] ?
       <span>
         <strong>Add the AI voice box</strong> — {formatPrice(VOICE_BOX.price)}, pending confirmation.
         An audio add-on. It does not depend on connecting an expression head to a home Wi-Fi network.
-        <a href="/voice-box">About the voice box</a>.
+        <a href="/voice-box/">About the voice box</a>.
       </span>
     </label>
   )}
@@ -68,7 +68,7 @@ const defaultPrice = p.prices[p.defaultMaterial] ?? Object.values(p.prices)[0] ?
     <button type="submit" class="btn">
       {isWarehouseStock(p) ? 'Add to inquiry — request to order' : 'Add to inquiry — request availability'}
     </button>
-    <a class="btn btn-ghost" href="/contact">Custom inquiry</a>
+    <a class="btn btn-ghost" href="/contact/">Custom inquiry</a>
   </div>
   <p class="fine">{PRICE_DISCLAIMER_SHORT} This is not a payment. You will review the request in your inquiry bag and submit it at checkout.</p>
 </form>

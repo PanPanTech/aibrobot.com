@@ -31,7 +31,7 @@ TPE describes a family of thermoplastic elastomers. STPE is the material designa
 
 Keep clean soft cloths, a gentle approved cleaner, a drying cloth and any specified powder together. Label the cleaner and retain its instructions. Separate cloths used on the body from those used around paint, hair or accessories. A cloth that caught grit while cleaning a stand should be washed before touching a soft surface.
 
-Prepare the figure's resting area before moving it. Use a clean padded support with enough room for the torso and limbs. Take off rings and check your fingernails for rough edges. Arrange help or suitable moving equipment if the weight or route is difficult. The [weight and skeleton guide](/blog/size-weight-and-internal-skeleton-options) explains why a poseable body still needs careful support.
+Prepare the figure's resting area before moving it. Use a clean padded support with enough room for the torso and limbs. Take off rings and check your fingernails for rough edges. Arrange help or suitable moving equipment if the weight or route is difficult. The [weight and skeleton guide](/blog/size-weight-and-internal-skeleton-options/) explains why a poseable body still needs careful support.
 
 | Stage | Practical action | Check before moving on |
 | --- | --- | --- |
@@ -73,7 +73,7 @@ Choose light, colour-fast clothing and inspect the inner seams, elastic and prin
 
 Keep the figure away from direct sun, radiators, heating pads and hot vehicles. Let its storage room remain cool and dry. General heat-resistance figures for an industrial polymer cannot establish an acceptable treatment temperature for a finished body containing paint, adhesives and a skeleton.
 
-Support broad areas rather than allowing a heel, elbow or folded joint to carry the load for weeks. Check the stand's documented capacity, fitting method and compatibility with the body. A seated position also needs support that avoids hard edges pressing into the surface. Review the [posing and storage guide](/blog/posing-stands-and-storage) before adopting a long-term arrangement.
+Support broad areas rather than allowing a heel, elbow or folded joint to carry the load for weeks. Check the stand's documented capacity, fitting method and compatibility with the body. A seated position also needs support that avoids hard edges pressing into the surface. Review the [posing and storage guide](/blog/posing-stands-and-storage/) before adopting a long-term arrangement.
 
 ## Inspect changes before attempting a repair
 
@@ -81,4 +81,4 @@ Routine inspection works best when it is consistent. Look at the neck, shoulders
 
 If a tear or seam opens, reduce movement at that area and photograph it with a scale nearby. Record when you first noticed it, any recent handling and the products used. Send those details through the agreed contact process before using glue, heat or a repair kit. Keep tools and improvised solvents away from the affected area while it is assessed.
 
-The [returns policy](/returns) explains the reporting route for damage or suspected defects. For a new delivery, use the [first-week inspection guide](/blog/first-week-unboxing-and-setup) to document the condition before cleaning and dressing. For a body with a confirmed silicone surface, consult the separate [silicone care guide](/blog/silicone-doll-care-and-longevity).
+The [returns policy](/returns/) explains the reporting route for damage or suspected defects. For a new delivery, use the [first-week inspection guide](/blog/first-week-unboxing-and-setup/) to document the condition before cleaning and dressing. For a body with a confirmed silicone surface, consult the separate [silicone care guide](/blog/silicone-doll-care-and-longevity/).

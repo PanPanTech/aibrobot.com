@@ -65,7 +65,7 @@
         unitPrice: Number(input.unitPrice) || 0,
         voicePrice: Number(input.voicePrice) || 0,
         qty: Number(input.qty) || 1,
-        href: input.href || ('/products/' + input.slug),
+        href: input.href || ('/products/' + input.slug + '/'),
         notes: input.notes || '',
       });
     }
@@ -380,7 +380,7 @@
     if (!root) return;
     var items = readCart();
     if (!items.length) {
-      root.innerHTML = '<p class="lead">Your inquiry bag is empty. <a href="/shop">Browse the collection</a> and add a figure before sending an order request.</p>';
+      root.innerHTML = '<p class="lead">Your inquiry bag is empty. <a href="/shop/">Browse the collection</a> and add a figure before sending an order request.</p>';
       var form = document.querySelector('form[data-aib-form="checkout"]');
       if (form) form.classList.add('is-hidden');
       return;
@@ -478,7 +478,7 @@
     var enter = document.getElementById('age-enter');
     var leave = document.getElementById('age-leave');
     if (enter) enter.addEventListener('click', function () { verifyAge(); });
-    if (leave) leave.addEventListener('click', function () { window.location.href = '/left'; });
+    if (leave) leave.addEventListener('click', function () { window.location.href = '/left/'; });
 
     var toggle = document.querySelector('[data-nav-toggle]');
     var header = document.querySelector('.site-header');
@@ -503,7 +503,7 @@
         e.preventDefault();
         var slug = form.getAttribute('data-slug');
         var name = form.getAttribute('data-name');
-        var href = form.getAttribute('data-href') || ('/products/' + slug);
+        var href = form.getAttribute('data-href') || ('/products/' + slug + '/');
         var material = form.getAttribute('data-material') || '';
         var hiddenMat = form.querySelector('input[name="material"]');
         if (hiddenMat && hiddenMat.value) material = hiddenMat.value;

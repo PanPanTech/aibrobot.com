@@ -46,13 +46,13 @@ Discuss who can receive the parcel and where it will be left or handed over unde
 
 ## Identify the dispatch route before comparing timing
 
-The [US](/in-stock-us) and [EU](/in-stock-eu) warehouse pages reflect lists received in November 2026. We reconfirm the unit, fitted head, material and availability before payment. A catalog entry does not publish a live unit count or reserve a unit while you consider it.
+The [US](/in-stock-us/) and [EU](/in-stock-eu/) warehouse pages reflect lists received in November 2026. We reconfirm the unit, fitted head, material and availability before payment. A catalog entry does not publish a live unit count or reserve a unit while you consider it.
 
 For made-to-order figures, ask for the configuration-specific preparation and dispatch information. Distinguish production, readiness for collection, carrier handover, customs clearance and final delivery. A production estimate covers only part of that journey. Save the latest written timing confirmation with the order.
 
-The [expression-head figure](/ai-robots/wm-164-f-1068) is available to order and is absent from the November 2026 warehouse lists used here. A similar conventional body on a warehouse list does not establish that the electronic configuration is ready to ship. Ask about the complete configuration you intend to purchase.
+The [expression-head figure](/ai-robots/wm-164-f-1068/) is available to order and is absent from the November 2026 warehouse lists used here. A similar conventional body on a warehouse list does not establish that the electronic configuration is ready to ship. Ask about the complete configuration you intend to purchase.
 
-If the proposed unit becomes unavailable, review the new option and its route before accepting a substitution. A different head, body material or warehouse may change the cost and timing. The [warehouse guide](/blog/in-stock-vs-made-to-order) explains the confirmation questions to ask.
+If the proposed unit becomes unavailable, review the new option and its route before accepting a substitution. A different head, body material or warehouse may change the cost and timing. The [warehouse guide](/blog/in-stock-vs-made-to-order/) explains the confirmation questions to ask.
 
 ## Request a delivered-cost breakdown
 
@@ -68,7 +68,7 @@ For example, compare two quotations using the same body, head, accessories and d
 
 Use a commercial description that reflects the actual goods and transaction. The invoice and packing list should let you connect the shipment with the accepted configuration. Ask for corrections through the responsible seller or carrier when a document contains an error.
 
-AIB Robot declines false descriptions, understated values and routing intended to avoid a destination prohibition. Describing a companion figure as an unrelated product cannot resolve an admissibility problem. Check unresolved legal questions before accepting the transaction, using the actual adult-realistic product and electronic options. The [destination-law guide](/blog/adult-products-and-the-law) provides a practical process.
+AIB Robot declines false descriptions, understated values and routing intended to avoid a destination prohibition. Describing a companion figure as an unrelated product cannot resolve an admissibility problem. Check unresolved legal questions before accepting the transaction, using the actual adult-realistic product and electronic options. The [destination-law guide](/blog/adult-products-and-the-law/) provides a practical process.
 
 Keep the quotation, accepted order, invoice and carrier reference together. If a clearance request arrives, check that it identifies your shipment and ask which document or payment is required. Provide information through the carrier's verified process. Avoid sending identity documents or payment details in response to an unverified message simply because a parcel is expected.
 
@@ -76,7 +76,7 @@ Keep the quotation, accepted order, invoice and carrier reference together. If a
 
 Checkout sends an order request and shows a request ID when the server receives it. Keep that ID for any follow-up. The website takes no card payment at checkout.
 
-The [terms](/terms) require confirmation of the specific unit, final price and shipping arrangement. Payment is arranged only through the accepted process once an appropriate processor is approved. Do not email a card number. Retain the written acceptance and a receipt showing what was paid and to whom.
+The [terms](/terms/) require confirmation of the specific unit, final price and shipping arrangement. Payment is arranged only through the accepted process once an appropriate processor is approved. Do not email a card number. Retain the written acceptance and a receipt showing what was paid and to whom.
 
 Ask about the expected payment statement description before paying if that matters to your privacy. A blog article cannot supply an unconfirmed merchant descriptor or promise what a bank will show. Refund handling, when applicable, also needs to follow the accepted process and relevant consumer rules.
 
@@ -96,9 +96,9 @@ If the body and an electronic accessory travel in separate cartons, request each
 
 Photograph the outer carton and label before discarding anything. Record crushing, split seams, punctures or moisture. Open carefully, then photograph displaced or damaged inner packing before moving the figure. Finally, document the product and any affected area, including a wider view showing its location.
 
-Check the delivered head, body material and accessories against the written configuration. If you see a tear, damaged connection or missing item, report that specific issue promptly. Keep the packaging while it is assessed. The [returns page](/returns) explains the current process for transit damage and suspected defects.
+Check the delivered head, body material and accessories against the written configuration. If you see a tear, damaged connection or missing item, report that specific issue promptly. Keep the packaging while it is assessed. The [returns page](/returns/) explains the current process for transit damage and suspected defects.
 
-Avoid repairing, returning or repeatedly testing a damaged area before receiving instructions. An electronic component should be assessed with the supplied approved setup method. Keep the head, ports and power equipment dry during body cleaning. The [first-week guide](/blog/first-week-unboxing-and-setup) covers the transition from inspection to care.
+Avoid repairing, returning or repeatedly testing a damaged area before receiving instructions. An electronic component should be assessed with the supplied approved setup method. Keep the head, ports and power equipment dry during body cleaning. The [first-week guide](/blog/first-week-unboxing-and-setup/) covers the transition from inspection to care.
 
 ## Deal with delays using the agreed order record
 
@@ -106,4 +106,4 @@ A created shipping label, carrier collection and a completed delivery are separa
 
 Where the US Mail, Internet, or Telephone Order Merchandise Rule applies, sellers need a reasonable basis for shipment representations and must address covered delays through the required consent or refund process. The exact circumstances matter, so retain the promised timing and notices. [FTC business guidance on online-order shipping](https://www.ftc.gov/business-guidance/resources/business-guide-ftcs-mail-internet-or-telephone-order-merchandise-rule)
 
-For an EU transaction, assess withdrawal and defective-goods rights under the applicable rules. A hygiene exception has conditions, and mandatory consumer protections remain relevant. The [EU buying guide](/blog/buying-a-companion-figure-in-the-eu) links the official explanations. Contact the seller with a clear account of the problem and the outcome you seek, then retain the response and any agreed next step.
+For an EU transaction, assess withdrawal and defective-goods rights under the applicable rules. A hygiene exception has conditions, and mandatory consumer protections remain relevant. The [EU buying guide](/blog/buying-a-companion-figure-in-the-eu/) links the official explanations. Contact the seller with a clear account of the problem and the outcome you seek, then retain the response and any agreed next step.

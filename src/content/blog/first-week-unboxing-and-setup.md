@@ -33,7 +33,7 @@ Choose an unpacking area with enough space for the carton and a clean padded sup
 
 Use the actual confirmed weight when planning assistance. The catalog includes 45 kg and 51 kg bodies, and packaging adds weight and awkward dimensions. A narrow staircase can make a long carton difficult even when several people are available. Ask about carton measurements before dispatch if access is uncertain.
 
-Gather a camera, the order confirmation, soft cloths and the approved care instructions. Keep cutting tools where they cannot fall onto the figure. Set aside a place for protective packing and small accessories, then read the [shipping information](/shipping) and [returns process](/returns) so you know what to retain if a problem appears.
+Gather a camera, the order confirmation, soft cloths and the approved care instructions. Keep cutting tools where they cannot fall onto the figure. Set aside a place for protective packing and small accessories, then read the [shipping information](/shipping/) and [returns process](/returns/) so you know what to retain if a problem appears.
 
 ## Day one begins with photographs and an inventory
 
@@ -68,7 +68,7 @@ Use gentle cleaning and controlled rinsing. Keep liquid away from seams leading 
 
 Cleaning and disinfection have different requirements. EPA explains that disinfectants have specific label directions and contact times. Those directions still need to be compatible with the finished figure. A household spray's strength does not establish that it is appropriate for the material or paint. [EPA explanation of cleaning and disinfection](https://www.epa.gov/coronavirus-and-disinfectants/whats-difference-between-products-disinfect-sanitize-and-clean)
 
-Use the [TPE and STPE guide](/blog/caring-for-tpe-and-stpe) or the [silicone guide](/blog/silicone-doll-care-and-longevity) for the next steps. Add powder or renewal products only where the exact unit's instructions recommend them.
+Use the [TPE and STPE guide](/blog/caring-for-tpe-and-stpe/) or the [silicone guide](/blog/silicone-doll-care-and-longevity/) for the next steps. Add powder or renewal products only where the exact unit's instructions recommend them.
 
 ## Establish a supported pose before dressing
 
@@ -76,7 +76,7 @@ Move slowly and support the torso and limb being repositioned. Keep joints withi
 
 Start with a supported resting or seated position that lets you inspect the contact areas. If you plan to stand the figure, confirm the body options and stand's capacity and fitting method first. The current bodies are manually posed. A photograph of a standing figure cannot establish the support arrangement behind that photograph.
 
-Choose light, colour-fast clothing for the first outfit and inspect its inside seams and fasteners. Remove accessories with sharp edges before repositioning. Check the surface when changing outfits, especially where elastic or dark trim was in contact. The [posing and storage article](/blog/posing-stands-and-storage) covers long-term support choices.
+Choose light, colour-fast clothing for the first outfit and inspect its inside seams and fasteners. Remove accessories with sharp edges before repositioning. Check the surface when changing outfits, especially where elastic or dark trim was in contact. The [posing and storage article](/blog/posing-stands-and-storage/) covers long-term support choices.
 
 ## Check optional electronics as a separate task
 
@@ -90,4 +90,4 @@ If connection fails, note the method attempted and the precise error. Compare it
 
 Once the basic checks are complete, observe how the support, clothing and storage location work in practice. Inspect pressure areas after the first pose and make a gentle adjustment if needed. Store cloths, care products and electronics instructions together so that future maintenance is repeatable.
 
-A useful end-of-week record contains the accepted configuration, delivery photographs, accessory inventory, care instructions and the outcome of electronic checks. Keep any unresolved concern in the same conversation with the order reference. The [buyer checklist](/blog/buyers-checklist-before-you-order) remains useful for verifying an omitted detail, while the [care page](/care) provides the routine to follow once setup is complete.
+A useful end-of-week record contains the accepted configuration, delivery photographs, accessory inventory, care instructions and the outcome of electronic checks. Keep any unresolved concern in the same conversation with the order reference. The [buyer checklist](/blog/buyers-checklist-before-you-order/) remains useful for verifying an omitted detail, while the [care page](/care/) provides the routine to follow once setup is complete.

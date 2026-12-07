@@ -38,7 +38,7 @@ The current collection includes bodies from 29 to 51 kg, with different shapes a
 | A different head | Connection and permitted head weight | Neck compatibility belongs to the complete pairing |
 | Electronic expressions | Exact head and control system | Motorized head functions need separate specifications |
 
-Use this table to describe your intended use in a [configuration inquiry](/contact). The more specific the pose or task, the easier it is to check whether the offered body is suitable.
+Use this table to describe your intended use in a [configuration inquiry](/contact/). The more specific the pose or task, the easier it is to check whether the offered body is suitable.
 
 ## What the frame contributes
 
@@ -48,7 +48,7 @@ A phrase such as articulated skeleton says little about the precise movement ran
 
 Joint resistance can also vary with design. You should know how a joint is meant to be moved before applying force. An unexpected stop, looseness, or sound during setup deserves assessment while the original condition can still be documented.
 
-Photographs show a finished pose. They rarely establish the forces used to arrange it or the supports outside the frame. The [posing and stand guide](/blog/posing-stands-and-storage) explains how to assess the complete arrangement.
+Photographs show a finished pose. They rarely establish the forces used to arrange it or the supports outside the frame. The [posing and stand guide](/blog/posing-stands-and-storage/) explains how to assess the complete arrangement.
 
 ## Keep weight attached to the exact body
 
@@ -82,13 +82,13 @@ Make room for the stand base and access for inspection. If the intended position
 
 ## Separate body articulation from head functions
 
-The current expression-head figure combines a manually posed body with the limited head and neck functions described on its [product page](/ai-robots/wm-164-f-1068). Its electronic functions require the exact head version and supplied instructions.
+The current expression-head figure combines a manually posed body with the limited head and neck functions described on its [product page](/ai-robots/wm-164-f-1068/). Its electronic functions require the exact head version and supplied instructions.
 
 If you are comparing it with a conventional companion body, ask separately about body support, head control, charging, and current network guidance. The ordinary 164 cm body's weight and measurement table belong to that listing.
 
-A requested [voice box](/voice-box) also has its own function and compatibility. Include it as a named accessory in the quotation so the complete product is clear.
+A requested [voice box](/voice-box/) also has its own function and compatibility. Include it as a named accessory in the quotation so the complete product is clear.
 
-For a changed head pairing, use the [hybrid guide](/blog/hybrid-silicone-head-and-tpe-body) to check neck hardware, assembly, color, and component care together.
+For a changed head pairing, use the [hybrid guide](/blog/hybrid-silicone-head-and-tpe-body/) to check neck hardware, assembly, color, and component care together.
 
 ## Inspect function during the first setup
 
@@ -96,9 +96,9 @@ Place the figure in a stable supported position before exploring its movement. K
 
 Move one joint at a time while supporting the adjacent body sections. Avoid pulling a limb from its far end or allowing the body's weight to load the neck during adjustment. Stop at unexpected resistance instead of trying to match a promotional pose immediately.
 
-Photograph any concern before disassembly or attempted repair. A short description of the joint, direction of movement, and symptom helps support assess the problem. The [returns page](/returns) describes how to raise a defect or delivery issue.
+Photograph any concern before disassembly or attempted repair. A short description of the joint, direction of movement, and symptom helps support assess the problem. The [returns page](/returns/) describes how to raise a defect or delivery issue.
 
-Keep the original packing while the initial inspection is under way. The [first-week setup guide](/blog/first-week-unboxing-and-setup) provides the wider sequence for checking the figure and included components.
+Keep the original packing while the initial inspection is under way. The [first-week setup guide](/blog/first-week-unboxing-and-setup/) provides the wider sequence for checking the figure and included components.
 
 ## Example of an option request
 
@@ -106,6 +106,6 @@ Suppose you want a figure seated most days, occasionally supported standing, and
 
 Ask which hand and foot versions are fitted, what support is approved for standing, and how the shoulders and elbows should be moved when dressing. Request the confirmed complete weight and the instructions that apply to that version.
 
-Add the preferred head and hair type so the neck and handling advice covers the whole order. Keep the resulting answers with the [measurement worksheet](/blog/how-to-choose-height-cup-and-weight).
+Add the preferred head and hair type so the neck and handling advice covers the whole order. Keep the resulting answers with the [measurement worksheet](/blog/how-to-choose-height-cup-and-weight/).
 
 This gives each option a purpose. You can then compare an available warehouse unit with a proposed made-to-order configuration using the same requirements, supported by a clear written specification.

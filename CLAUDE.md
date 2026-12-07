@@ -2,7 +2,7 @@
 
 ## 站点定位
 - **AIB Robot（AI Bionic Robot）**：英文 DTC 品类站，卖 **AI 仿生 / 陪伴机器人**——1 款 AI 表情头仿生机器人（WM-164-F-1068，164 cm 身体，**不能行走**，$3,099）+ 约 19 款成人陪伴人偶（STPE / 硅胶 / TPE，站内称"过渡产品"）+ AI 语音盒（$100 加购）。
-- **成人站（18+）**：目录、成人商品页和其余成人内容保留年龄门与成人评级。AI 表情头分类说明和价格、Wi-Fi 两篇纯文字指南不走年龄门，使用品牌图标作为分享图。商品详情保留年龄门。
+- **成人站（18+）**：成人商品目录（`/shop/`、`/in-stock-us/`、`/in-stock-eu/`）与商品详情页（`/products/*/`、`/ai-robots/wm-164-f-1068/`）保留年龄门与 `meta rating=adult`（`requireAge={true}`），且年龄门使用 `.age-gate-title` 而非 `<h1>`。首页、`/ai-robots/`、全部博客文章/标签页、以及科普/FAQ/政策页默认 `requireAge={false}`（不带 `rating=adult` 与年龄门，不展示 `/images/products/` 商品图，分享图使用品牌图标）。
 - 目标：Google 自然搜索 + AI 搜索（ChatGPT / Perplexity / Google AI 模式）引用 → 询价单（/cart → /checkout 下单请求、/contact、/wholesale）。
 - 市场：英文，美国 / 欧盟（有美国仓、欧盟仓清单页 /in-stock-us、/in-stock-eu）。
 
